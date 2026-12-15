@@ -1,4 +1,4 @@
-name: KONTU V3.5 deterministic motion laboratory
+name: KONTU V3.6 spring and event laboratory
 on:
   push:
     branches: [recovery/production-audit]
@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: git diff --exit-code a7910b8442b71cdddb8888f1955e040ef898c434 HEAD -- src tests package.json tsconfig.json vite.config.ts index.html apps/kontu-next evidence
+      - run: git diff --exit-code 7c97783d1866a36e6d5276f6cd81d5ab50f7255c HEAD -- src tests package.json tsconfig.json vite.config.ts index.html apps/kontu-next evidence
       - run: npm install --no-audit --no-fund
       - run: npm run typecheck && npm test && npm run build
   lab:
@@ -26,16 +26,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --check lab/motion/engine.mjs && node --check scripts/build-motion-fixtures-v35.mjs && node --check scripts/test-motion-v35.mjs && node --check scripts/runtime-consumer-v35.mjs
-      - run: node scripts/build-motion-fixtures-v35.mjs
+      - run: node --check lab/motion/engine-v36.mjs && node --check scripts/build-motion-fixtures-v36.mjs && node --check scripts/test-motion-v36.mjs && node --check scripts/runtime-consumer-v36.mjs
+      - run: node scripts/build-motion-fixtures-v36.mjs
       - run: npm install --no-save --package-lock=false --no-audit --no-fund playwright@1.56.1
       - run: npx playwright install --with-deps chromium
-      - run: node scripts/test-motion-v35.mjs
+      - run: node scripts/test-motion-v36.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v35-lab
-          path: evidence/v35/
+          name: v36-lab
+          path: evidence/v36/
   runtime:
     runs-on: ubuntu-24.04
     steps:
@@ -44,15 +44,32 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
-      - run: mkdir -p evidence/v35 && node scripts/runtime-consumer-v35.mjs
+      - run: mkdir -p evidence/v36 && node scripts/runtime-consumer-v36.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v35-runtime
-          path: evidence/v35/runtime-consumers.json
+          name: v36-runtime
+          path: evidence/v36/runtime-consumers.json
+  original:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check scripts/observe-original-v36.mjs
+      - run: npm install --no-save --package-lock=false --no-audit --no-fund playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/observe-original-v36.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v36-original
+          path: evidence/v36/original-observations.json
   preserve:
-    needs: [baseline,lab,runtime]
-    if: github.ref == 'refs/heads/recovery/production-audit'
+    needs: [baseline,lab,runtime,original]
+    if: always() && needs.baseline.result == 'success' && github.ref == 'refs/heads/recovery/production-audit'
     runs-on: ubuntu-24.04
     permissions:
       contents: write
@@ -62,18 +79,23 @@ jobs:
           ref: recovery/production-audit
       - uses: actions/download-artifact@v4
         with:
-          name: v35-lab
-          path: evidence/v35
+          name: v36-lab
+          path: evidence/v36
       - uses: actions/download-artifact@v4
         with:
-          name: v35-runtime
-          path: evidence/v35
+          name: v36-runtime
+          path: evidence/v36
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: v36-original
+          path: evidence/v36
       - run: |
           set -euo pipefail
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add evidence/v35
+          git add evidence/v36
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Preserve measured KONTU V3.5 laboratory evidence"
+          git commit -m "Preserve measured KONTU V3.6 laboratory evidence"
           git push origin HEAD:refs/heads/recovery/production-audit
