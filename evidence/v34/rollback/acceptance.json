@@ -1,0 +1,173 @@
+{
+  "status": "PASS_SAMPLED_ROLLBACK",
+  "pairs": [
+    {
+      "viewport": "desktop",
+      "scheme": "light",
+      "before": 0.07292052469135803,
+      "after": 0.07292052469135803,
+      "delta": 0,
+      "pageHeightBefore": 869,
+      "pageHeightAfter": 869,
+      "heroYError": 0,
+      "heroFontError": 0
+    },
+    {
+      "viewport": "desktop",
+      "scheme": "dark",
+      "before": 0.06112268518518518,
+      "after": 0.06112268518518518,
+      "delta": 0,
+      "pageHeightBefore": 869,
+      "pageHeightAfter": 869,
+      "heroYError": 0,
+      "heroFontError": 0
+    },
+    {
+      "viewport": "tablet",
+      "scheme": "light",
+      "before": 0.10856882731119792,
+      "after": 0.10856882731119792,
+      "delta": 0,
+      "pageHeightBefore": 732,
+      "pageHeightAfter": 732,
+      "heroYError": 0,
+      "heroFontError": 0
+    },
+    {
+      "viewport": "tablet",
+      "scheme": "dark",
+      "before": 0.09552256266276042,
+      "after": 0.09552256266276042,
+      "delta": 0,
+      "pageHeightBefore": 732,
+      "pageHeightAfter": 732,
+      "heroYError": 0,
+      "heroFontError": 0
+    },
+    {
+      "viewport": "mobile",
+      "scheme": "light",
+      "before": 0.15397982743954308,
+      "after": 0.15397982743954308,
+      "delta": 0,
+      "pageHeightBefore": 757,
+      "pageHeightAfter": 757,
+      "heroYError": 0,
+      "heroFontError": 0
+    },
+    {
+      "viewport": "mobile",
+      "scheme": "dark",
+      "before": 0.13655972779195527,
+      "after": 0.13655972779195527,
+      "delta": 0,
+      "pageHeightBefore": 757,
+      "pageHeightAfter": 757,
+      "heroYError": 0,
+      "heroFontError": 0
+    }
+  ],
+  "failures": [],
+  "checks": [
+    {
+      "name": "faq-toggle",
+      "status": "PASS",
+      "before": "false",
+      "after": "true"
+    },
+    {
+      "name": "billing-radio-label",
+      "status": "PASS",
+      "before": [
+        {
+          "value": "monthly",
+          "checked": true
+        },
+        {
+          "value": "yearly",
+          "checked": false
+        },
+        {
+          "value": "lifetime",
+          "checked": false
+        }
+      ],
+      "after": [
+        {
+          "value": "monthly",
+          "checked": false
+        },
+        {
+          "value": "yearly",
+          "checked": true
+        },
+        {
+          "value": "lifetime",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "name": "budget-slider",
+      "status": "PASS",
+      "before": "$800.00 available",
+      "after": "$750.00 available"
+    },
+    {
+      "name": "faq-toggle",
+      "status": "PASS",
+      "before": "false",
+      "after": "true"
+    },
+    {
+      "name": "billing-radio-label",
+      "status": "PASS",
+      "before": [
+        {
+          "value": "monthly",
+          "checked": true
+        },
+        {
+          "value": "yearly",
+          "checked": false
+        },
+        {
+          "value": "lifetime",
+          "checked": false
+        }
+      ],
+      "after": [
+        {
+          "value": "monthly",
+          "checked": false
+        },
+        {
+          "value": "yearly",
+          "checked": true
+        },
+        {
+          "value": "lifetime",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "name": "mobile-menu",
+      "status": "PASS",
+      "open": [
+        true
+      ],
+      "closed": [
+        false
+      ]
+    },
+    {
+      "name": "budget-slider",
+      "status": "PASS",
+      "before": "$800.00 available",
+      "after": "$750.00 available"
+    }
+  ],
+  "limitations": "V3.1 restored default, not full original parity. V3.3 remains rejected experimental candidate."
+}
