@@ -1,0 +1,345 @@
+{
+  "origin": "https://kontu.io",
+  "generatedAt": "2026-12-15T06:51:28.067Z",
+  "limits": {
+    "maxRequests": 80,
+    "maxBytes": 12582912,
+    "scope": "same origin, literal imports only"
+  },
+  "discovered": 23,
+  "truncated": false,
+  "records": [
+    {
+      "url": "https://kontu.io/",
+      "kind": "html",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "bytes": 142371,
+      "sha256": "07af05d09b0ed879f3ef13a82f0ba3979234385b8b3ebf3400d4e2394d59d579"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/3wp50aj-9xjqy.css",
+      "kind": "css",
+      "status": 200,
+      "type": "text/css;charset=UTF-8",
+      "bytes": 59138,
+      "sha256": "af0460fd21ec69888c90bcac318d26a9ed0cddc0b4c757da41c040b1afee5348"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/03i8bpw8vb9dy.js",
+      "kind": "js",
+      "status": 200,
+      "type": "text/javascript;charset=UTF-8",
+      "bytes": 28682,
+      "sha256": "fa3788b3c0ef1a88c7f62fac187e0e9b6b59c46a49298ac361781e0807e63a3f"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/0e1_gy_o4m7w-.js",
+      "kind": "js",
+      "status": 200,
+      "type": "text/javascript;charset=UTF-8",
+      "bytes": 181310,
+      "sha256": "b74c94c1116e8cc0af6155b3b28b70a2ff0027315b95d22c8ec1735dfa035b15"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/2doj_jeqpyfie.js",
+      "kind": "js",
+      "status": 200,
+      "type": "text/javascript;charset=UTF-8",
+      "bytes": 390248,
+      "sha256": "845c27263eac08055129ea4ebe899bc7fa801e1a04a79d2076f3e9182d7b04bf"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/3rcrz4cm4lfu4.js",
+      "kind": "js",
+      "status": 200,
+      "type": "text/javascript;charset=UTF-8",
+      "bytes": 228591,
+      "sha256": "65f783a7d12df8e12e7b528631e7767377e55c0a88a93a53dcf69cdaaa592213"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/turbopack-27u243h3tbor7.js",
+      "kind": "js",
+      "status": 200,
+      "type": "text/javascript;charset=UTF-8",
+      "bytes": 11776,
+      "sha256": "f80041a02fb0d6f7d3006642eadbb231c5a7120f90662c17b6ac84aeb6413c9a"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/0sait0cq01hol.js",
+      "kind": "js",
+      "status": 200,
+      "type": "text/javascript;charset=UTF-8",
+      "bytes": 4710,
+      "sha256": "9133cce39ece803d929a22b56d9a4a2116345d48f132a0396832f084854e800c"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "kind": "js",
+      "status": 200,
+      "type": "text/javascript;charset=UTF-8",
+      "bytes": 24903,
+      "sha256": "765dffd7c0119e8e001be661730d6d58767f6346a4c209b43fad830691c54183"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/3r3-bzxz2dvsr.js",
+      "kind": "js",
+      "status": 200,
+      "type": "text/javascript;charset=UTF-8",
+      "bytes": 13761,
+      "sha256": "2261f560922f5d197feb5257be691a0ca2f0908e7b0dfda15ae9f43289062bfe"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/06-d_ytieh385.js",
+      "kind": "js",
+      "status": 200,
+      "type": "text/javascript;charset=UTF-8",
+      "bytes": 76107,
+      "sha256": "6a3867a2602489815b92568bf6e5610f048ae05b191ef1e43255a3d8b0a87506"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "kind": "js",
+      "status": 200,
+      "type": "text/javascript;charset=UTF-8",
+      "bytes": 112594,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/3wp50aj-9xjqy.css.map",
+      "kind": "map",
+      "status": 403,
+      "type": "application/xml",
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/03i8bpw8vb9dy.js.map",
+      "kind": "map",
+      "status": 403,
+      "type": "application/xml",
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/0e1_gy_o4m7w-.js.map",
+      "kind": "map",
+      "status": 403,
+      "type": "application/xml",
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/2doj_jeqpyfie.js.map",
+      "kind": "map",
+      "status": 403,
+      "type": "application/xml",
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/3rcrz4cm4lfu4.js.map",
+      "kind": "map",
+      "status": 403,
+      "type": "application/xml",
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/turbopack-27u243h3tbor7.js.map",
+      "kind": "map",
+      "status": 403,
+      "type": "application/xml",
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/0sait0cq01hol.js.map",
+      "kind": "map",
+      "status": 403,
+      "type": "application/xml",
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js.map",
+      "kind": "map",
+      "status": 403,
+      "type": "application/xml",
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/3r3-bzxz2dvsr.js.map",
+      "kind": "map",
+      "status": 403,
+      "type": "application/xml",
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/06-d_ytieh385.js.map",
+      "kind": "map",
+      "status": 403,
+      "type": "application/xml",
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938"
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/0cz1d0mv5g_q7.js.map",
+      "kind": "map",
+      "status": 403,
+      "type": "application/xml",
+      "bytes": 111,
+      "sha256": "a824bc7739e226e1b40ea0f8c4e4f4c6f796fc3b4abfa6e9abe3bd119a30d938"
+    }
+  ],
+  "edges": [
+    {
+      "from": "https://kontu.io/",
+      "to": "https://kontu.io/",
+      "kind": "html",
+      "reason": "entry"
+    },
+    {
+      "from": "https://kontu.io/",
+      "to": "https://kontu.io/_next/static/chunks/3wp50aj-9xjqy.css",
+      "kind": "css",
+      "reason": "stylesheet"
+    },
+    {
+      "from": "https://kontu.io/",
+      "to": "https://kontu.io/_next/static/chunks/03i8bpw8vb9dy.js",
+      "kind": "js",
+      "reason": "preload"
+    },
+    {
+      "from": "https://kontu.io/",
+      "to": "https://kontu.io/_next/static/chunks/0e1_gy_o4m7w-.js",
+      "kind": "js",
+      "reason": "script-src"
+    },
+    {
+      "from": "https://kontu.io/",
+      "to": "https://kontu.io/_next/static/chunks/2doj_jeqpyfie.js",
+      "kind": "js",
+      "reason": "script-src"
+    },
+    {
+      "from": "https://kontu.io/",
+      "to": "https://kontu.io/_next/static/chunks/3rcrz4cm4lfu4.js",
+      "kind": "js",
+      "reason": "script-src"
+    },
+    {
+      "from": "https://kontu.io/",
+      "to": "https://kontu.io/_next/static/chunks/turbopack-27u243h3tbor7.js",
+      "kind": "js",
+      "reason": "script-src"
+    },
+    {
+      "from": "https://kontu.io/",
+      "to": "https://kontu.io/_next/static/chunks/0sait0cq01hol.js",
+      "kind": "js",
+      "reason": "script-src"
+    },
+    {
+      "from": "https://kontu.io/",
+      "to": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "kind": "js",
+      "reason": "script-src"
+    },
+    {
+      "from": "https://kontu.io/",
+      "to": "https://kontu.io/_next/static/chunks/3r3-bzxz2dvsr.js",
+      "kind": "js",
+      "reason": "script-src"
+    },
+    {
+      "from": "https://kontu.io/",
+      "to": "https://kontu.io/_next/static/chunks/06-d_ytieh385.js",
+      "kind": "js",
+      "reason": "script-src"
+    },
+    {
+      "from": "https://kontu.io/",
+      "to": "https://kontu.io/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "kind": "js",
+      "reason": "script-src"
+    },
+    {
+      "from": "https://kontu.io/",
+      "to": "https://kontu.io/_next/static/chunks/03i8bpw8vb9dy.js",
+      "kind": "js",
+      "reason": "script-src"
+    },
+    {
+      "from": "https://kontu.io/_next/static/chunks/3wp50aj-9xjqy.css",
+      "to": "https://kontu.io/_next/static/chunks/3wp50aj-9xjqy.css.map",
+      "kind": "map",
+      "reason": "conventional suffix"
+    },
+    {
+      "from": "https://kontu.io/_next/static/chunks/03i8bpw8vb9dy.js",
+      "to": "https://kontu.io/_next/static/chunks/03i8bpw8vb9dy.js.map",
+      "kind": "map",
+      "reason": "conventional suffix"
+    },
+    {
+      "from": "https://kontu.io/_next/static/chunks/0e1_gy_o4m7w-.js",
+      "to": "https://kontu.io/_next/static/chunks/0e1_gy_o4m7w-.js.map",
+      "kind": "map",
+      "reason": "conventional suffix"
+    },
+    {
+      "from": "https://kontu.io/_next/static/chunks/2doj_jeqpyfie.js",
+      "to": "https://kontu.io/_next/static/chunks/2doj_jeqpyfie.js.map",
+      "kind": "map",
+      "reason": "conventional suffix"
+    },
+    {
+      "from": "https://kontu.io/_next/static/chunks/3rcrz4cm4lfu4.js",
+      "to": "https://kontu.io/_next/static/chunks/3rcrz4cm4lfu4.js.map",
+      "kind": "map",
+      "reason": "conventional suffix"
+    },
+    {
+      "from": "https://kontu.io/_next/static/chunks/turbopack-27u243h3tbor7.js",
+      "to": "https://kontu.io/_next/static/chunks/turbopack-27u243h3tbor7.js.map",
+      "kind": "map",
+      "reason": "conventional suffix"
+    },
+    {
+      "from": "https://kontu.io/_next/static/chunks/0sait0cq01hol.js",
+      "to": "https://kontu.io/_next/static/chunks/0sait0cq01hol.js.map",
+      "kind": "map",
+      "reason": "conventional suffix"
+    },
+    {
+      "from": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "to": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js.map",
+      "kind": "map",
+      "reason": "conventional suffix"
+    },
+    {
+      "from": "https://kontu.io/_next/static/chunks/3r3-bzxz2dvsr.js",
+      "to": "https://kontu.io/_next/static/chunks/3r3-bzxz2dvsr.js.map",
+      "kind": "map",
+      "reason": "conventional suffix"
+    },
+    {
+      "from": "https://kontu.io/_next/static/chunks/06-d_ytieh385.js",
+      "to": "https://kontu.io/_next/static/chunks/06-d_ytieh385.js.map",
+      "kind": "map",
+      "reason": "conventional suffix"
+    },
+    {
+      "from": "https://kontu.io/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "to": "https://kontu.io/_next/static/chunks/0cz1d0mv5g_q7.js.map",
+      "kind": "map",
+      "reason": "conventional suffix"
+    }
+  ],
+  "maps": [],
+  "skippedCount": 0
+}

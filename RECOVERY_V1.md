@@ -10,3 +10,6 @@ See evidence/module-map.csv. All names are proposed, not recovered. No original 
 - HTTP acquisition, source map validation, original framework, module graph, runtime parity, visual parity: HOLD until actual evidence.
 - Scaffold: independent approximation; CI build/test result must be checked on Actions.
 - No deployment. Public repository: do not publish third-party source/maps/assets or credentials without rights review.
+
+## Observed production evidence — Run 49482783909
+Audit and scaffold jobs both completed successfully. Home HTML 142371 bytes; 10 JS files, 1 CSS, 11 conventional map URLs returned 403 application/xml. Zero valid source maps or inline map directives discovered. All 23 responses fingerprinted. No evidence of Vite in target: /_next/static/chunks/ and turbopack runtime establish Next.js/Turbopack production. The Vite scaffold is an independent control, not the target architecture. Next.js reconstruction should follow verified route and module analysis. Vite scaffold typecheck, 3 unit tests, production build passed; these checks are not original parity. Artifact 16851733923. Evidence: evidence/production-audit-v1.json. Exact version, all routes, dynamic chunks, API and component identities remain HOLD.
