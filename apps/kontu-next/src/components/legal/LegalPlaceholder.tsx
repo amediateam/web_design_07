@@ -1,0 +1,1 @@
+export function LegalPlaceholder({title,original}:{title:string;original:string}){return <main className="section"><h1>{title}</h1><p>This preview does not reproduce the original legal document. Read the current document on the live service.</p><a className="button" href={original}>Open original document</a></main>}

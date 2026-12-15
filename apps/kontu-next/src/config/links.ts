@@ -1,0 +1,1 @@
+export const links = { signIn:'https://app.kontu.io/signin', signUp:'https://app.kontu.io/signup', monthly:'https://app.kontu.io/signup?plan=monthly', privacy:'https://kontu.io/privacy', terms:'https://kontu.io/terms' } as const;

@@ -1,0 +1,3 @@
+const items=[['Plan ahead','Balance expected income, bills and saving goals.'],['Share the plan','Coordinate a budget with other people.'],['Separate projects','Create a distinct plan for a move or trip.'],['Understand spending','Review categories across periods.'],['Multiple currencies','Plan international expenses in different currencies.']];
+// TODO: inferred from build — no original animation or illustration recovered.
+export function Features(){return <section id="features" className="section"><h2>Plan with more clarity</h2><div className="feature-grid">{items.map(([title,description],i)=><article key={title}><span className="eyebrow">0{i+1}</span><h3>{title}</h3><p>{description}</p></article>)}</div></section>}

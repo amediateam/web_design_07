@@ -1,4 +1,4 @@
-name: Recovery audit and scaffold CI
+name: Recovery V2 audit and architecture CI
 on:
   push:
     branches: [recovery/production-audit]
@@ -6,22 +6,26 @@ on:
 permissions:
   contents: read
 jobs:
-  audit:
+  deep-audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm run audit:production
+      - run: npm install --no-audit --no-fund
+      - run: npm install --no-save --package-lock=false parse5@7.3.0
+      - run: node scripts/audit-deep-v2.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: production-audit-metadata
-          path: evidence/production-audit.json
+          name: deep-v2-metadata
+          path: |
+            evidence/deep-v2.json
+            evidence/deep-v2-modules.csv
           if-no-files-found: warn
-  scaffold:
+  vite-control:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -33,10 +37,51 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
-      - run: node scripts/audit-turbopack.mjs
+  next-app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Initialize official CLI scaffold
+        run: |
+          cd "$RUNNER_TEMP"
+          npx --yes create-next-app@latest kontu-next --typescript --eslint --no-tailwind --app --src-dir --use-npm --import-alias "@/*" --skip-install --disable-git --yes
+          cd kontu-next
+          node -e 'console.log("CNA_MANIFEST "+JSON.stringify(require("./package.json")))'
+          node -e 'const fs=require("fs");console.log("CNA_CONFIG "+JSON.stringify(Object.fromEntries(["tsconfig.json","eslint.config.mjs","next.config.ts",".gitignore"].filter(x=>fs.existsSync(x)).map(x=>[x,fs.readFileSync(x,"utf8")]))))'
+      - name: Overlay recovery source and install
+        run: |
+          cd "$RUNNER_TEMP/kontu-next"
+          rm -rf src
+          cp -R "$GITHUB_WORKSPACE/apps/kontu-next/src" ./src
+          cp "$GITHUB_WORKSPACE/apps/kontu-next/next.config.ts" ./next.config.ts
+          npm install --no-audit --no-fund
+          node -e 'console.log("CNA_RESOLVED "+JSON.stringify(Object.fromEntries(["next","react","react-dom","typescript","eslint","eslint-config-next","@types/node","@types/react","@types/react-dom"].map(x=>[x,require(x+"/package.json").version]))))'
+          mkdir -p "$GITHUB_WORKSPACE/evidence/cna"
+          cp package.json package-lock.json tsconfig.json eslint.config.mjs next.config.ts "$GITHUB_WORKSPACE/evidence/cna/"
+      - name: Lint and build Next.js
+        run: |
+          cd "$RUNNER_TEMP/kontu-next"
+          npx eslint .
+          npm run build
+          npx tsc --noEmit
+      - name: Local HTTP smoke (no deploy)
+        run: |
+          cd "$RUNNER_TEMP/kontu-next"
+          npm run start -- --hostname 127.0.0.1 --port 3100 > "$RUNNER_TEMP/next-server.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:3100/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node "$GITHUB_WORKSPACE/scripts/smoke-next.mjs"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: turbopack-audit-metadata
-          path: evidence/turbopack-audit.json
+          name: cna-generated-manifests
+          path: evidence/cna/
           if-no-files-found: warn

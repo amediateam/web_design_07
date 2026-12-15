@@ -4,3 +4,6 @@ dist/
 !.env.example
 evidence/production-audit.json
 evidence/turbopack-audit.json
+evidence/deep-v2.json
+evidence/deep-v2-modules.csv
+evidence/cna/

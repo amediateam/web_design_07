@@ -1,0 +1,305 @@
+{
+  "routeProfiles": [
+    {
+      "route": "/",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "bytes": 142371,
+      "sha256": "07af05d09b0ed879f3ef13a82f0ba3979234385b8b3ebf3400d4e2394d59d579",
+      "flightMarker": true,
+      "pagesDataMarker": false,
+      "chunkPaths": [
+        "/_next/static/chunks/03i8bpw8vb9dy.js",
+        "/_next/static/chunks/0e1_gy_o4m7w-.js",
+        "/_next/static/chunks/2doj_jeqpyfie.js",
+        "/_next/static/chunks/3rcrz4cm4lfu4.js",
+        "/_next/static/chunks/turbopack-27u243h3tbor7.js",
+        "/_next/static/chunks/0sait0cq01hol.js",
+        "/_next/static/chunks/13f-ax_x8dsoq.js",
+        "/_next/static/chunks/3r3-bzxz2dvsr.js",
+        "/_next/static/chunks/06-d_ytieh385.js",
+        "/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ]
+    },
+    {
+      "route": "/privacy",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "bytes": 126439,
+      "sha256": "42b9ea6d2e6c4b3eecf947f5bc253a8be5d4a5862e3c076a3345cb1c041a5389",
+      "flightMarker": true,
+      "pagesDataMarker": false,
+      "chunkPaths": [
+        "/_next/static/chunks/03i8bpw8vb9dy.js",
+        "/_next/static/chunks/0e1_gy_o4m7w-.js",
+        "/_next/static/chunks/2doj_jeqpyfie.js",
+        "/_next/static/chunks/3rcrz4cm4lfu4.js",
+        "/_next/static/chunks/turbopack-27u243h3tbor7.js",
+        "/_next/static/chunks/0sait0cq01hol.js",
+        "/_next/static/chunks/13f-ax_x8dsoq.js",
+        "/_next/static/chunks/3r3-bzxz2dvsr.js",
+        "/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ]
+    },
+    {
+      "route": "/terms",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "bytes": 133247,
+      "sha256": "cee3c154324a42e1512916d543b9bacd71e9ae792beccd56f0faaa377e2f962b",
+      "flightMarker": true,
+      "pagesDataMarker": false,
+      "chunkPaths": [
+        "/_next/static/chunks/03i8bpw8vb9dy.js",
+        "/_next/static/chunks/0e1_gy_o4m7w-.js",
+        "/_next/static/chunks/2doj_jeqpyfie.js",
+        "/_next/static/chunks/3rcrz4cm4lfu4.js",
+        "/_next/static/chunks/turbopack-27u243h3tbor7.js",
+        "/_next/static/chunks/0sait0cq01hol.js",
+        "/_next/static/chunks/13f-ax_x8dsoq.js",
+        "/_next/static/chunks/3r3-bzxz2dvsr.js",
+        "/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "url": "https://kontu.io/_next/static/chunks/03i8bpw8vb9dy.js",
+      "status": 200,
+      "bytes": 28682,
+      "sha256": "fa3788b3c0ef1a88c7f62fac187e0e9b6b59c46a49298ac361781e0807e63a3f",
+      "baselineMatch": true,
+      "astNodes": 8895,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 0,
+          "slots": 4,
+          "firstKinds": [
+            "ConditionalExpression",
+            "CallExpression",
+            "FirstLiteralToken",
+            "ArrowFunction"
+          ]
+        }
+      ],
+      "candidateCount": 1
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/0e1_gy_o4m7w-.js",
+      "status": 200,
+      "bytes": 181310,
+      "sha256": "b74c94c1116e8cc0af6155b3b28b70a2ff0027315b95d22c8ec1735dfa035b15",
+      "baselineMatch": true,
+      "astNodes": 63057,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 19,
+          "slots": 197,
+          "firstKinds": [
+            "ConditionalExpression",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken"
+          ]
+        }
+      ],
+      "candidateCount": 98
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/2doj_jeqpyfie.js",
+      "status": 200,
+      "bytes": 390248,
+      "sha256": "845c27263eac08055129ea4ebe899bc7fa801e1a04a79d2076f3e9182d7b04bf",
+      "baselineMatch": true,
+      "astNodes": 145674,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 0,
+          "slots": 3,
+          "firstKinds": [
+            "ConditionalExpression",
+            "FirstLiteralToken",
+            "ArrowFunction"
+          ]
+        }
+      ],
+      "candidateCount": 1
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/3rcrz4cm4lfu4.js",
+      "status": 200,
+      "bytes": 228591,
+      "sha256": "65f783a7d12df8e12e7b528631e7767377e55c0a88a93a53dcf69cdaaa592213",
+      "baselineMatch": true,
+      "astNodes": 94838,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 0,
+          "slots": 4,
+          "firstKinds": [
+            "ConditionalExpression",
+            "CallExpression",
+            "FirstLiteralToken",
+            "ArrowFunction"
+          ]
+        }
+      ],
+      "candidateCount": 1
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/turbopack-27u243h3tbor7.js",
+      "status": 200,
+      "bytes": 11776,
+      "sha256": "f80041a02fb0d6f7d3006642eadbb231c5a7120f90662c17b6ac84aeb6413c9a",
+      "baselineMatch": true,
+      "astNodes": 5015,
+      "parseDiagnostics": 0,
+      "registrations": [],
+      "candidateCount": 0
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/0sait0cq01hol.js",
+      "status": 200,
+      "bytes": 4710,
+      "sha256": "9133cce39ece803d929a22b56d9a4a2116345d48f132a0396832f084854e800c",
+      "baselineMatch": true,
+      "astNodes": 897,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 19,
+          "slots": 10,
+          "firstKinds": [
+            "ConditionalExpression",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "ArrowFunction"
+          ]
+        }
+      ],
+      "candidateCount": 5
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "status": 200,
+      "bytes": 24903,
+      "sha256": "765dffd7c0119e8e001be661730d6d58767f6346a4c209b43fad830691c54183",
+      "baselineMatch": true,
+      "astNodes": 7581,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 0,
+          "slots": 6,
+          "firstKinds": [
+            "ConditionalExpression",
+            "CallExpression",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "ArrowFunction"
+          ]
+        }
+      ],
+      "candidateCount": 2
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/3r3-bzxz2dvsr.js",
+      "status": 200,
+      "bytes": 13761,
+      "sha256": "2261f560922f5d197feb5257be691a0ca2f0908e7b0dfda15ae9f43289062bfe",
+      "baselineMatch": true,
+      "astNodes": 4561,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 19,
+          "slots": 31,
+          "firstKinds": [
+            "ConditionalExpression",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken"
+          ]
+        }
+      ],
+      "candidateCount": 15
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/06-d_ytieh385.js",
+      "status": 200,
+      "bytes": 76107,
+      "sha256": "6a3867a2602489815b92568bf6e5610f048ae05b191ef1e43255a3d8b0a87506",
+      "baselineMatch": true,
+      "astNodes": 25855,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 19,
+          "slots": 31,
+          "firstKinds": [
+            "ConditionalExpression",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken",
+            "ArrowFunction",
+            "FirstLiteralToken"
+          ]
+        }
+      ],
+      "candidateCount": 16
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "status": 200,
+      "bytes": 112594,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "baselineMatch": true,
+      "astNodes": 48108,
+      "parseDiagnostics": 0,
+      "registrations": [],
+      "candidateCount": 0
+    }
+  ],
+  "summary": {
+    "routes": 3,
+    "js": 10,
+    "candidates": 139,
+    "distinctIds": 139,
+    "callReferences": 411,
+    "knownTargetCalls": 330
+  },
+  "errors": []
+}
