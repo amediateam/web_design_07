@@ -33,7 +33,7 @@ jobs:
           name: v3-static
           path: evidence/v3/runtime-static.json
   browser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
