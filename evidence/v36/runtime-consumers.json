@@ -1,0 +1,1912 @@
+{
+  "summary": {
+    "digestMatch": true,
+    "consumerSites": 42,
+    "receiverBound": 33,
+    "ownerGroups": 28,
+    "methods": 3,
+    "methodCallBindings": 5
+  },
+  "rows": [
+    {
+      "method": "defineProperty",
+      "offset": 565,
+      "argumentKinds": [
+        "Identifier",
+        "Identifier",
+        "Identifier"
+      ],
+      "hash": "8453374026ff579c273c9a21dcd3b05db2fba4f5d9bacf110f46920e58260974",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 534,
+        "kind": "FunctionDeclaration",
+        "hash": "5516f55b200c1f970a006d50aed698e73b0a2bc8d73b6b423ed7da504dee7f88"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "Object",
+        "bindings": [],
+        "classification": "ECMASCRIPT_INTRINSIC_CANDIDATE"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 545,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        [
+          {
+            "offset": 547,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ],
+        [
+          {
+            "offset": 549,
+            "kind": "Parameter",
+            "hash": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "get",
+      "offset": 616,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "61e36d8a32cb72ff633b82415bd1192f48c5e5df5505a2bb7e6223967d08a3c4",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 594,
+        "kind": "FunctionDeclaration",
+        "hash": "723de2d0c67178331426cb3cdb3722d49b0f0b2bfe3de105832a174e34be2722"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 605,
+          "kind": "Parameter",
+          "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "e",
+        "bindings": [
+          {
+            "offset": 605,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 607,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "get",
+      "offset": 682,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "61e36d8a32cb72ff633b82415bd1192f48c5e5df5505a2bb7e6223967d08a3c4",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 660,
+        "kind": "FunctionDeclaration",
+        "hash": "ebc91adad4640ebe807660369cdb130a2c0a4fba4b742e738d0819b97bdeea2b"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 671,
+          "kind": "Parameter",
+          "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "e",
+        "bindings": [
+          {
+            "offset": 671,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 673,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "set",
+      "offset": 718,
+      "argumentKinds": [
+        "Identifier",
+        "Identifier"
+      ],
+      "hash": "941056d8ae9822f4505efbd2a1a0a7f97314ff1b6fa37d76a40e862810b93d67",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 660,
+        "kind": "FunctionDeclaration",
+        "hash": "ebc91adad4640ebe807660369cdb130a2c0a4fba4b742e738d0819b97bdeea2b"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 671,
+          "kind": "Parameter",
+          "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "e",
+        "bindings": [
+          {
+            "offset": 671,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 673,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ],
+        [
+          {
+            "offset": 680,
+            "kind": "VariableDeclaration",
+            "hash": "d1a7905eb3d29368c2e89cffd0727e3c9833aff1ddc37818436097184fd1274d"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "push",
+      "offset": 1369,
+      "argumentKinds": [
+        "Identifier",
+        "FirstLiteralToken",
+        "PropertyAccessExpression"
+      ],
+      "hash": "f2badc551c192987b5c2c203c0480a0ef6035d8405faccfedec04fd7bde9e744",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 1272,
+        "kind": "FunctionDeclaration",
+        "hash": "f9be5cfa03800edf0fa5d49c2256f5f519fc57f6c122d324b11575413dd91ed5"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 1283,
+          "kind": "Parameter",
+          "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "e",
+        "bindings": [
+          {
+            "offset": 1283,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 1285,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "method": "push",
+      "offset": 1410,
+      "argumentKinds": [
+        "Identifier",
+        "PropertyAccessExpression"
+      ],
+      "hash": "4ec2c1d6ec4c6a48148ef2b60edcf08c4a3bd8e225487ffbccf61d47866f8b20",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 1272,
+        "kind": "FunctionDeclaration",
+        "hash": "f9be5cfa03800edf0fa5d49c2256f5f519fc57f6c122d324b11575413dd91ed5"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 1283,
+          "kind": "Parameter",
+          "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "e",
+        "bindings": [
+          {
+            "offset": 1283,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 1285,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ],
+        []
+      ]
+    },
+    {
+      "method": "push",
+      "offset": 1426,
+      "argumentKinds": [
+        "Identifier",
+        "ArrowFunction"
+      ],
+      "hash": "22c03d87806480c06004f02e3b9e1e1e863266979ae7e54f1c733cca1dd22d0e",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 1272,
+        "kind": "FunctionDeclaration",
+        "hash": "f9be5cfa03800edf0fa5d49c2256f5f519fc57f6c122d324b11575413dd91ed5"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 1283,
+          "kind": "Parameter",
+          "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "e",
+        "bindings": [
+          {
+            "offset": 1283,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 1285,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ],
+        []
+      ]
+    },
+    {
+      "method": "get",
+      "offset": 1926,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "2339f307e2c3357a0be336056db1e559f9b7e6b402a8b4418917b41ee333dd9d",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 1906,
+        "kind": "FunctionExpression",
+        "hash": "2ee35f87e34b94ed3f74e8860d0120a092d8dcfbe7129f2f1ee4fe9bfa74ba20"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 384,
+          "kind": "VariableDeclaration",
+          "hash": "513df1a73e379ed0bbb52dc78661046677172d9e27a9719391eb5080b69dca47"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "i",
+        "bindings": [
+          {
+            "offset": 384,
+            "kind": "VariableDeclaration",
+            "hash": "513df1a73e379ed0bbb52dc78661046677172d9e27a9719391eb5080b69dca47"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 1915,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "set",
+      "offset": 1942,
+      "argumentKinds": [
+        "Identifier",
+        "BinaryExpression"
+      ],
+      "hash": "4a2058a89aab1b30d63520182d813c7df5d61d4472e982bc249e0b91cf07186d",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 1906,
+        "kind": "FunctionExpression",
+        "hash": "2ee35f87e34b94ed3f74e8860d0120a092d8dcfbe7129f2f1ee4fe9bfa74ba20"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 384,
+          "kind": "VariableDeclaration",
+          "hash": "513df1a73e379ed0bbb52dc78661046677172d9e27a9719391eb5080b69dca47"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "i",
+        "bindings": [
+          {
+            "offset": 384,
+            "kind": "VariableDeclaration",
+            "hash": "513df1a73e379ed0bbb52dc78661046677172d9e27a9719391eb5080b69dca47"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 1915,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        []
+      ]
+    },
+    {
+      "method": "get",
+      "offset": 2130,
+      "argumentKinds": [
+        "Identifier",
+        "Identifier"
+      ],
+      "hash": "048315f263bb035e2bb61345dbf8dddc80e2aa7a260485e01436c5c687e92a7a",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 2066,
+        "kind": "MethodDeclaration",
+        "hash": "2c13820b4bdd236274b3af905b9913490c258a82143a806eebc8e9ad5aaca514"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "Reflect",
+        "bindings": [],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 2070,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        [
+          {
+            "offset": 2072,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "get",
+      "offset": 2168,
+      "argumentKinds": [
+        "Identifier",
+        "Identifier"
+      ],
+      "hash": "88a5284ff42e77e0a27bb7a43f62c5ba27637cde4c1b4deb0bfdea4355bf6492",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 2066,
+        "kind": "MethodDeclaration",
+        "hash": "2c13820b4bdd236274b3af905b9913490c258a82143a806eebc8e9ad5aaca514"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "Reflect",
+        "bindings": [],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 2151,
+            "kind": "VariableDeclaration",
+            "hash": "468ae1e58fa9456b151303595a419faee47761c8ce6841e7511c409cc383cbe6"
+          }
+        ],
+        [
+          {
+            "offset": 2072,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "push",
+      "offset": 2432,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "601ef4ad19d3e0a783de524b8e8c02ad8b3e77c841d0ad32ced9839f927609b5",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 2319,
+        "kind": "MethodDeclaration",
+        "hash": "a64f96b3efa24f1c32a865ba7e34b9f2a3a373c25ad9d078119fe52698e8f6be"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 2334,
+          "kind": "VariableDeclaration",
+          "hash": "06aa271715455a3c4d027baee68e32b81e9312c2fa52d4f9585075b844945ec3"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "t",
+        "bindings": [
+          {
+            "offset": 2334,
+            "kind": "VariableDeclaration",
+            "hash": "06aa271715455a3c4d027baee68e32b81e9312c2fa52d4f9585075b844945ec3"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 2378,
+            "kind": "VariableDeclaration",
+            "hash": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "get",
+      "offset": 2634,
+      "argumentKinds": [
+        "Identifier",
+        "Identifier"
+      ],
+      "hash": "c509f548ecdcb60001abe008491eed7194f0d00f31eb4ae515b52457812332f3",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 2630,
+        "kind": "ArrowFunction",
+        "hash": "f6edfcf805ee553bdac170664a0adae2ae1fcce16da4facd72973382c69b77d2"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "Reflect",
+        "bindings": [],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 2577,
+            "kind": "VariableDeclaration",
+            "hash": "4e0e0bb51bc5654757d20120626f6b92c75b4d0de630acb590453c3371f61ef7"
+          }
+        ],
+        [
+          {
+            "offset": 2479,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "push",
+      "offset": 2700,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "e3d7db9bbf3844a4a29480512d21acff7080bea6f1aac3112efad2af76d9fc86",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 1824,
+        "kind": "FunctionExpression",
+        "hash": "cf3a425ce4c0b7b0160fc940a18117815e226cd0b282022e5b3e28ccb66de195"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 1904,
+          "kind": "VariableDeclaration",
+          "hash": "307e13d61793d36b12bb89c471a89cbf07eac8cd9e7b0f1e0d95cb53f654f7a7"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "o",
+        "bindings": [
+          {
+            "offset": 1904,
+            "kind": "VariableDeclaration",
+            "hash": "307e13d61793d36b12bb89c471a89cbf07eac8cd9e7b0f1e0d95cb53f654f7a7"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 1833,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "push",
+      "offset": 3051,
+      "argumentKinds": [
+        "Identifier",
+        "CallExpression"
+      ],
+      "hash": "1aad49e110afb92d250aeef7a4026db09f5a8e453bb6a3366f313e9b64668b07",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 2898,
+        "kind": "FunctionDeclaration",
+        "hash": "e21d41c9f265ea80322bddeb250b2a1eb225413665b6e6bd0533ea0bcfc299c4"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 2920,
+          "kind": "VariableDeclaration",
+          "hash": "231419e01a620a612b23fe4ee251b7a77b6c39dace2413df0ce9f5fc63554f67"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "n",
+        "bindings": [
+          {
+            "offset": 2920,
+            "kind": "VariableDeclaration",
+            "hash": "231419e01a620a612b23fe4ee251b7a77b6c39dace2413df0ce9f5fc63554f67"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 3016,
+            "kind": "VariableDeclaration",
+            "hash": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1"
+          }
+        ],
+        []
+      ]
+    },
+    {
+      "method": "push",
+      "offset": 3174,
+      "argumentKinds": [
+        "StringLiteral",
+        "FirstLiteralToken",
+        "Identifier"
+      ],
+      "hash": "722e6b1d276770231a09890d70ad36b67668906f81e2a0e36a7ef742037841c7",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 2898,
+        "kind": "FunctionDeclaration",
+        "hash": "e21d41c9f265ea80322bddeb250b2a1eb225413665b6e6bd0533ea0bcfc299c4"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 2920,
+          "kind": "VariableDeclaration",
+          "hash": "231419e01a620a612b23fe4ee251b7a77b6c39dace2413df0ce9f5fc63554f67"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "n",
+        "bindings": [
+          {
+            "offset": 2920,
+            "kind": "VariableDeclaration",
+            "hash": "231419e01a620a612b23fe4ee251b7a77b6c39dace2413df0ce9f5fc63554f67"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [],
+        [],
+        [
+          {
+            "offset": 2909,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "defineProperty",
+      "offset": 4565,
+      "argumentKinds": [
+        "ThisKeyword",
+        "Identifier",
+        "ObjectLiteralExpression"
+      ],
+      "hash": "86725398375f66d042a284d06dbb07c945df7b7fe045bb76350288e5a83c3fec",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 4389,
+        "kind": "FunctionExpression",
+        "hash": "4b7bc44242ee0b9311a90d0043f7f4cfd2b683e308ba158d85b8e1d0b654acdc"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "Object",
+        "bindings": [],
+        "classification": "ECMASCRIPT_INTRINSIC_CANDIDATE"
+      },
+      "argumentBindings": [
+        [],
+        [
+          {
+            "offset": 4462,
+            "kind": "VariableDeclaration",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ],
+        []
+      ]
+    },
+    {
+      "method": "forEach",
+      "offset": 5030,
+      "argumentKinds": [
+        "ArrowFunction"
+      ],
+      "hash": "4e3636ad6478cc583ccfd4c7390071741e02a2b3d6be8c8bf36367583bcc1229",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 4987,
+        "kind": "FunctionDeclaration",
+        "hash": "76cc490c7f4f65a2d1c42a8f9df4ee731f1cecf79e8e7c9be1a64c6c9dc35f94"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 4998,
+          "kind": "Parameter",
+          "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "e",
+        "bindings": [
+          {
+            "offset": 4998,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        []
+      ]
+    },
+    {
+      "method": "forEach",
+      "offset": 5059,
+      "argumentKinds": [
+        "ArrowFunction"
+      ],
+      "hash": "e85268d0bc84bfbcacb536bb85c2db577037e8dc9e98c46d47a325ecf2d80eec",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 4987,
+        "kind": "FunctionDeclaration",
+        "hash": "76cc490c7f4f65a2d1c42a8f9df4ee731f1cecf79e8e7c9be1a64c6c9dc35f94"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 4998,
+          "kind": "Parameter",
+          "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "e",
+        "bindings": [
+          {
+            "offset": 4998,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        []
+      ]
+    },
+    {
+      "method": "forEach",
+      "offset": 5274,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "eb76df4a3b075cc7a6650d563594f263e66acaa65b53fe6f0ae151c31abd64b8",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 5262,
+        "kind": "ArrowFunction",
+        "hash": "c21021181a28c9cececc4b85ccf2043dea7ca08a3a8dfdc2f8224e10d3fbb990"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 5180,
+          "kind": "VariableDeclaration",
+          "hash": "bebf20a26d903675a74ca8824b3daecb74626047aa7da9fb3ebac1c0b9c8d040"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "o",
+        "bindings": [
+          {
+            "offset": 5180,
+            "kind": "VariableDeclaration",
+            "hash": "bebf20a26d903675a74ca8824b3daecb74626047aa7da9fb3ebac1c0b9c8d040"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 5262,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "defineProperty",
+      "offset": 5344,
+      "argumentKinds": [
+        "Identifier",
+        "StringLiteral",
+        "Identifier"
+      ],
+      "hash": "f20f38b93bda0c511c1b0a370c88b12103924eb0b3bb265d4187346bf3cd2047",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 5112,
+        "kind": "FunctionExpression",
+        "hash": "69a9af4acee7902ce0e65dcf6fe60c0c3a53e4f02441498b72ada79ac91edfaa"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "Object",
+        "bindings": [],
+        "classification": "ECMASCRIPT_INTRINSIC_CANDIDATE"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 5130,
+            "kind": "VariableDeclaration",
+            "hash": "a2505fd6b2f8d2a848529b211ec3671e597d3e8255063f6f548e27c756f79f63"
+          }
+        ],
+        [],
+        [
+          {
+            "offset": 5306,
+            "kind": "VariableDeclaration",
+            "hash": "e43f2fbf4bb38c209e8a486d83f72a1cb53fed72c334e951ef68905588d7fc55"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "defineProperty",
+      "offset": 5381,
+      "argumentKinds": [
+        "Identifier",
+        "StringLiteral",
+        "Identifier"
+      ],
+      "hash": "910024533e0cdc8af0449ac5a22456f3f2acbbbcc080ac41afe2ac50cda705a3",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 5112,
+        "kind": "FunctionExpression",
+        "hash": "69a9af4acee7902ce0e65dcf6fe60c0c3a53e4f02441498b72ada79ac91edfaa"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "Object",
+        "bindings": [],
+        "classification": "ECMASCRIPT_INTRINSIC_CANDIDATE"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 5130,
+            "kind": "VariableDeclaration",
+            "hash": "a2505fd6b2f8d2a848529b211ec3671e597d3e8255063f6f548e27c756f79f63"
+          }
+        ],
+        [],
+        [
+          {
+            "offset": 5306,
+            "kind": "VariableDeclaration",
+            "hash": "e43f2fbf4bb38c209e8a486d83f72a1cb53fed72c334e951ef68905588d7fc55"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "push",
+      "offset": 5907,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "70d6b16fc4626371df2c9dfbcd277bd5d31a4cf70d545b81b4f62057ae1d8a09",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 5832,
+        "kind": "FunctionDeclaration",
+        "hash": "93989f2e8b842e1b8c6554feeb7e90a22855c996ac38c02d887794d6c2130fa7"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 5843,
+          "kind": "Parameter",
+          "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "e",
+        "bindings": [
+          {
+            "offset": 5843,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 5791,
+            "kind": "VariableDeclaration",
+            "hash": "efcb0425d5f10ab13aa15f3e34b12bdbf27a8f32f44e834df98b03978012fd0f"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "set",
+      "offset": 6182,
+      "argumentKinds": [
+        "Identifier",
+        "Identifier"
+      ],
+      "hash": "941056d8ae9822f4505efbd2a1a0a7f97314ff1b6fa37d76a40e862810b93d67",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 6164,
+        "kind": "FunctionDeclaration",
+        "hash": "80300ab4e98d4a1c3892f83cb0cff75a565aba9fa2828fa38470638d342ac4ff"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 6175,
+          "kind": "Parameter",
+          "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "e",
+        "bindings": [
+          {
+            "offset": 6175,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 6177,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ],
+        [
+          {
+            "offset": 6179,
+            "kind": "Parameter",
+            "hash": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "get",
+      "offset": 6206,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "61e36d8a32cb72ff633b82415bd1192f48c5e5df5505a2bb7e6223967d08a3c4",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 6201,
+        "kind": "ArrowFunction",
+        "hash": "dfffd029a50bf3cc0d61f92132064a8c3986a019e63bfbc332f95e14d0e21137"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 6175,
+          "kind": "Parameter",
+          "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "e",
+        "bindings": [
+          {
+            "offset": 6175,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 6177,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "get",
+      "offset": 6380,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "9ee307ec93cb6b2f6f8d08fcf666d95153af5240da31f851b0f67d11f5365f23",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 6365,
+        "kind": "ArrowFunction",
+        "hash": "f8dfdffa751766e6026413f1768d8ec2eb3e58a704e5d946ce15a8a13a753410"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 6134,
+          "kind": "VariableDeclaration",
+          "hash": "2c15e20bb18c18808e48d75f974e85284b8ec4dc55bdf88df67b36f5cb360a2c"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "$",
+        "bindings": [
+          {
+            "offset": 6134,
+            "kind": "VariableDeclaration",
+            "hash": "2c15e20bb18c18808e48d75f974e85284b8ec4dc55bdf88df67b36f5cb360a2c"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 6365,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "get",
+      "offset": 6655,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "126552ff1e295033df721eec710ac412f3503ebd38dc70b0b12f3775b28f4364",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 6606,
+        "kind": "FunctionDeclaration",
+        "hash": "001ee97d954c5a4881a45baabf77131b227cd7ef9d158d9feef0e1907cb04784"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 6592,
+          "kind": "VariableDeclaration",
+          "hash": "73862ec8dc0a6883a3e9854e83901a6525346915ec68652599c9d48467e56fba"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "L",
+        "bindings": [
+          {
+            "offset": 6592,
+            "kind": "VariableDeclaration",
+            "hash": "73862ec8dc0a6883a3e9854e83901a6525346915ec68652599c9d48467e56fba"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 6628,
+            "kind": "VariableDeclaration",
+            "hash": "1af712a1a211f7dee13ba03e008c46fdf92a2d9de6e005dc11a6b0d2fbccdf79"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "set",
+      "offset": 7047,
+      "argumentKinds": [
+        "Identifier",
+        "Identifier"
+      ],
+      "hash": "1f49569bf695a50a6bee624038261e82f9aca9c00fb134646e515a8ae3bd5e8c",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 6606,
+        "kind": "FunctionDeclaration",
+        "hash": "001ee97d954c5a4881a45baabf77131b227cd7ef9d158d9feef0e1907cb04784"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 6592,
+          "kind": "VariableDeclaration",
+          "hash": "73862ec8dc0a6883a3e9854e83901a6525346915ec68652599c9d48467e56fba"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "L",
+        "bindings": [
+          {
+            "offset": 6592,
+            "kind": "VariableDeclaration",
+            "hash": "73862ec8dc0a6883a3e9854e83901a6525346915ec68652599c9d48467e56fba"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 6628,
+            "kind": "VariableDeclaration",
+            "hash": "1af712a1a211f7dee13ba03e008c46fdf92a2d9de6e005dc11a6b0d2fbccdf79"
+          }
+        ],
+        [
+          {
+            "offset": 6653,
+            "kind": "VariableDeclaration",
+            "hash": "a6e32ef7d17814753045e1c8824a79090e6ab78e55e71d55474da3aace0b55c7"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "get",
+      "offset": 7815,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "2b498fa9eb80700b041a4d2a26621e4e93613073ae7de217a480288aa69ac46e",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 7791,
+        "kind": "FunctionDeclaration",
+        "hash": "5cbec3fc293cfd2a6e839ae1b5d1540d3b914c9d19c5235d767b28b840cc6df3"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 374,
+          "kind": "VariableDeclaration",
+          "hash": "983d7c8368b40cfeb846af120aaa6f9d37a3a4413aa939066a32b82d7748431a"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "l",
+        "bindings": [
+          {
+            "offset": 374,
+            "kind": "VariableDeclaration",
+            "hash": "983d7c8368b40cfeb846af120aaa6f9d37a3a4413aa939066a32b82d7748431a"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 7802,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "set",
+      "offset": 8202,
+      "argumentKinds": [
+        "Identifier",
+        "Identifier"
+      ],
+      "hash": "99c14c7068282b136832238493e0139310f3fe354e2079b9d309a65c1cd1d2d3",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 7791,
+        "kind": "FunctionDeclaration",
+        "hash": "5cbec3fc293cfd2a6e839ae1b5d1540d3b914c9d19c5235d767b28b840cc6df3"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 7735,
+          "kind": "VariableDeclaration",
+          "hash": "75f0ce91431a519dbe22ba688ab2de0843c4f05b2b74311f6044b114b2f6bc37"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "X",
+        "bindings": [
+          {
+            "offset": 7735,
+            "kind": "VariableDeclaration",
+            "hash": "75f0ce91431a519dbe22ba688ab2de0843c4f05b2b74311f6044b114b2f6bc37"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 7802,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        [
+          {
+            "offset": 8183,
+            "kind": "VariableDeclaration",
+            "hash": "22d7888cd66fbaf781b423cfc3e5a63cf991a080190ff5bf0d5723765ecf000e"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "get",
+      "offset": 8972,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "9d302bf915c1b8e920e4ae5c0cab542c6ec74db78b536e5cd44fd99b6503d5dc",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 8703,
+        "kind": "FunctionExpression",
+        "hash": "9a7ae70cd666e34cff401e46c7bf21cfd9cdc5b688e7f73531e6753642b4177e"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 374,
+          "kind": "VariableDeclaration",
+          "hash": "983d7c8368b40cfeb846af120aaa6f9d37a3a4413aa939066a32b82d7748431a"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "l",
+        "bindings": [
+          {
+            "offset": 374,
+            "kind": "VariableDeclaration",
+            "hash": "983d7c8368b40cfeb846af120aaa6f9d37a3a4413aa939066a32b82d7748431a"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 8963,
+            "kind": "VariableDeclaration",
+            "hash": "d793486bbba45a6708435895dd512d1e68efd2753b218c54b0ced8d39b8b8b9e"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "defineProperty",
+      "offset": 9068,
+      "argumentKinds": [
+        "Identifier",
+        "StringLiteral",
+        "ObjectLiteralExpression"
+      ],
+      "hash": "17d5c56eccd1ee7caba0c403ec00f12675ece46686fd8a7e0f883d76a2225130",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 8703,
+        "kind": "FunctionExpression",
+        "hash": "9a7ae70cd666e34cff401e46c7bf21cfd9cdc5b688e7f73531e6753642b4177e"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "Object",
+        "bindings": [],
+        "classification": "ECMASCRIPT_INTRINSIC_CANDIDATE"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 8931,
+            "kind": "VariableDeclaration",
+            "hash": "3b37d3fab56a879bcab2f6a4f301e90f03ec1106a7214b96e6fd336cfad9604a"
+          }
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "method": "set",
+      "offset": 9134,
+      "argumentKinds": [
+        "Identifier",
+        "Identifier"
+      ],
+      "hash": "20fead7d7906f9f0640de4b6292317d1f2cea0fbd946df5b8aa3b5aac89ae210",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 8703,
+        "kind": "FunctionExpression",
+        "hash": "9a7ae70cd666e34cff401e46c7bf21cfd9cdc5b688e7f73531e6753642b4177e"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 374,
+          "kind": "VariableDeclaration",
+          "hash": "983d7c8368b40cfeb846af120aaa6f9d37a3a4413aa939066a32b82d7748431a"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "l",
+        "bindings": [
+          {
+            "offset": 374,
+            "kind": "VariableDeclaration",
+            "hash": "983d7c8368b40cfeb846af120aaa6f9d37a3a4413aa939066a32b82d7748431a"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 9039,
+            "kind": "VariableDeclaration",
+            "hash": "33e1500f6aafc9693f88d118ff8b8639e5e02a7bd3832b990f559d8bf27a9cc3"
+          }
+        ],
+        [
+          {
+            "offset": 9002,
+            "kind": "VariableDeclaration",
+            "hash": "98d25b8327c0a67a384074f171ed25a86db20b616190b8c515c492d28658d4c2"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "get",
+      "offset": 9313,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "7a8e0aac70ab8cffdee49ba6123a65fcb22637de2779a7e3079f15eebb2f9bbf",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 9293,
+        "kind": "FunctionDeclaration",
+        "hash": "fd8783efe9fd1f8ed7e52d17b5e6b2f726e503b90e67a5c12297e37ef6dd4aa4"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 9283,
+          "kind": "VariableDeclaration",
+          "hash": "d532304115155390353c6f6f516ad5f4ae9c069d551d7e26e00a1bc3d604b0da"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "Q",
+        "bindings": [
+          {
+            "offset": 9283,
+            "kind": "VariableDeclaration",
+            "hash": "d532304115155390353c6f6f516ad5f4ae9c069d551d7e26e00a1bc3d604b0da"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 9304,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "set",
+      "offset": 9466,
+      "argumentKinds": [
+        "Identifier",
+        "Identifier"
+      ],
+      "hash": "a0ab6357ab720a590632de708a1921d54159c03a6c48e2e49ace25c1ee786da0",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 9293,
+        "kind": "FunctionDeclaration",
+        "hash": "fd8783efe9fd1f8ed7e52d17b5e6b2f726e503b90e67a5c12297e37ef6dd4aa4"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 9283,
+          "kind": "VariableDeclaration",
+          "hash": "d532304115155390353c6f6f516ad5f4ae9c069d551d7e26e00a1bc3d604b0da"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "Q",
+        "bindings": [
+          {
+            "offset": 9283,
+            "kind": "VariableDeclaration",
+            "hash": "d532304115155390353c6f6f516ad5f4ae9c069d551d7e26e00a1bc3d604b0da"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 9304,
+            "kind": "Parameter",
+            "hash": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+          }
+        ],
+        [
+          {
+            "offset": 9311,
+            "kind": "VariableDeclaration",
+            "hash": "091363aea775d47444fc65e44de8c8ee2a4ca3ad7d89563057461070b4d246bd"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "get",
+      "offset": 9592,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "7506820f3ff75d4e48da642cbaeed37358c350d2f2de40dc26e69f49552b8532",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 9486,
+        "kind": "FunctionDeclaration",
+        "hash": "0b32bba23049e39370b038da70314ef28bcc718749278100cb32a6f20eea552c"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 9283,
+          "kind": "VariableDeclaration",
+          "hash": "d532304115155390353c6f6f516ad5f4ae9c069d551d7e26e00a1bc3d604b0da"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "Q",
+        "bindings": [
+          {
+            "offset": 9283,
+            "kind": "VariableDeclaration",
+            "hash": "d532304115155390353c6f6f516ad5f4ae9c069d551d7e26e00a1bc3d604b0da"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 9499,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "get",
+      "offset": 9606,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "7506820f3ff75d4e48da642cbaeed37358c350d2f2de40dc26e69f49552b8532",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 9486,
+        "kind": "FunctionDeclaration",
+        "hash": "0b32bba23049e39370b038da70314ef28bcc718749278100cb32a6f20eea552c"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 9283,
+          "kind": "VariableDeclaration",
+          "hash": "d532304115155390353c6f6f516ad5f4ae9c069d551d7e26e00a1bc3d604b0da"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "Q",
+        "bindings": [
+          {
+            "offset": 9283,
+            "kind": "VariableDeclaration",
+            "hash": "d532304115155390353c6f6f516ad5f4ae9c069d551d7e26e00a1bc3d604b0da"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 9499,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "get",
+      "offset": 9692,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "7506820f3ff75d4e48da642cbaeed37358c350d2f2de40dc26e69f49552b8532",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 9675,
+        "kind": "ArrowFunction",
+        "hash": "a64332600f36d85d574bd816a690de8d4fe0b087d160d58617945cd7535c7789"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 9283,
+          "kind": "VariableDeclaration",
+          "hash": "d532304115155390353c6f6f516ad5f4ae9c069d551d7e26e00a1bc3d604b0da"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "Q",
+        "bindings": [
+          {
+            "offset": 9283,
+            "kind": "VariableDeclaration",
+            "hash": "d532304115155390353c6f6f516ad5f4ae9c069d551d7e26e00a1bc3d604b0da"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 9499,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "push",
+      "offset": 9983,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "adac610cd55b93e6ca44d2229136eddf442264d926a3a10789f37fe3f7d00bd6",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 9781,
+        "kind": "FunctionDeclaration",
+        "hash": "bbe6dd3042d7654f77dc6f2a8518ef26c2584b59280ad780a30cdce9b9af64ae"
+      },
+      "receiverKind": "PropertyAccessExpression",
+      "receiverDeclarations": [],
+      "receiverShape": {
+        "kind": "property",
+        "property": "TURBOPACK_NEXT_CHUNK_URLS",
+        "base": {
+          "kind": "identifier",
+          "name": "self",
+          "bindings": [],
+          "classification": "IDENTIFIER"
+        },
+        "bindings": []
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 9795,
+            "kind": "Parameter",
+            "hash": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "push",
+      "offset": 10365,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "146e38ac495d5f92ea492251eb485a4a0d15293edf8826f694236390934d6f2a",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 10150,
+        "kind": "FunctionExpression",
+        "hash": "3746b272b54c31fccda2a7aa42f72a15d87d60d06c684978f4957020ee82e34b"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 10231,
+          "kind": "VariableDeclaration",
+          "hash": "cfd524251db191e55f84d23f04245aa7fae7c5f3c67aea6e6db510d012b45c99"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "o",
+        "bindings": [
+          {
+            "offset": 10231,
+            "kind": "VariableDeclaration",
+            "hash": "cfd524251db191e55f84d23f04245aa7fae7c5f3c67aea6e6db510d012b45c99"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 10268,
+            "kind": "VariableDeclaration",
+            "hash": "41283b64e1e8543bde78b391cb29406e6177350a40c4e0b7cdaaf44b961ca0e5"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "push",
+      "offset": 10863,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "ac1d4b55651b28f25a0242e28d50914475ce8c1914c717852f02c2bfb78d4a09",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 10711,
+        "kind": "FunctionExpression",
+        "hash": "0e1c6e7a8c89d136475eb408093a8a2fcac20a4d01a5db775aa9b093d7cc6b37"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 10789,
+          "kind": "VariableDeclaration",
+          "hash": "231419e01a620a612b23fe4ee251b7a77b6c39dace2413df0ce9f5fc63554f67"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "n",
+        "bindings": [
+          {
+            "offset": 10789,
+            "kind": "VariableDeclaration",
+            "hash": "231419e01a620a612b23fe4ee251b7a77b6c39dace2413df0ce9f5fc63554f67"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 10826,
+            "kind": "VariableDeclaration",
+            "hash": "fcd8b3434606d4f513fa9f5b1d0dc47d0232287d2364ab4d4a8250d1656530fb"
+          }
+        ]
+      ]
+    },
+    {
+      "method": "forEach",
+      "offset": 11759,
+      "argumentKinds": [
+        "Identifier"
+      ],
+      "hash": "16cbb5051669773b1bcba9a45b0c34e4069b870c6e06dc826b38a58b6811b24f",
+      "status": "STATIC_RECEIVER_ANALYSIS_RUNTIME_HOLD",
+      "owner": {
+        "offset": 1,
+        "kind": "ArrowFunction",
+        "hash": "2c81aa5b98d9ffffdda535a3c6dd4507a70c428f94362e74872ec9002113b4a0"
+      },
+      "receiverKind": "Identifier",
+      "receiverDeclarations": [
+        {
+          "offset": 18,
+          "kind": "VariableDeclaration",
+          "hash": "cb5506ff636087cca42c5eb5243d80baaa66d73a501744f422bd8e12c7d74a6b"
+        }
+      ],
+      "receiverShape": {
+        "kind": "identifier",
+        "name": "r",
+        "bindings": [
+          {
+            "offset": 18,
+            "kind": "VariableDeclaration",
+            "hash": "cb5506ff636087cca42c5eb5243d80baaa66d73a501744f422bd8e12c7d74a6b"
+          }
+        ],
+        "classification": "IDENTIFIER"
+      },
+      "argumentBindings": [
+        [
+          {
+            "offset": 8360,
+            "kind": "FunctionDeclaration",
+            "hash": "0b2e1a08c8dfca5e196fd36473492f7c8e445e7d833bb2c6fc9204c74a56a110"
+          }
+        ]
+      ]
+    }
+  ],
+  "methodBodies": [
+    {
+      "method": "s",
+      "offset": 1163,
+      "bodyHash": "66714e0cde027592c53e8c1c063a2aa1453ec5abdbb7f60a7dfcb8cda3141053",
+      "calls": [
+        {
+          "offset": 1202,
+          "calleeDeclarations": [
+            {
+              "offset": 660,
+              "kind": "FunctionDeclaration",
+              "hash": "ebc91adad4640ebe807660369cdb130a2c0a4fba4b742e738d0819b97bdeea2b"
+            }
+          ]
+        },
+        {
+          "offset": 1263,
+          "calleeDeclarations": [
+            {
+              "offset": 806,
+              "kind": "FunctionDeclaration",
+              "hash": "a5d3e7b50d8accbaa75717581526e81f49132c6b482937a8d3d6439abbbe16dd"
+            }
+          ]
+        }
+      ],
+      "status": "STATIC_CALLEE_BINDINGS_RUNTIME_HOLD"
+    },
+    {
+      "method": "i",
+      "offset": 3206,
+      "bodyHash": "116e92514bb34dc1aeff9bf067cacad20f4c6bf2d1f2aa532af38b92c5b188cf",
+      "calls": [
+        {
+          "offset": 3226,
+          "calleeDeclarations": [
+            {
+              "offset": 7755,
+              "kind": "VariableDeclaration",
+              "hash": "302a7c5155ace827029616df2af246cd52e8da02f604e856d4469f5c3ae9af9c"
+            }
+          ]
+        },
+        {
+          "offset": 3325,
+          "calleeDeclarations": [
+            {
+              "offset": 2898,
+              "kind": "FunctionDeclaration",
+              "hash": "e21d41c9f265ea80322bddeb250b2a1eb225413665b6e6bd0533ea0bcfc299c4"
+            }
+          ]
+        }
+      ],
+      "status": "STATIC_CALLEE_BINDINGS_RUNTIME_HOLD"
+    },
+    {
+      "method": "r",
+      "offset": 3723,
+      "bodyHash": "f90a728d85b19782c2d7c41c662034c2a19991a7c972d544739ffeeb63b5f335",
+      "calls": [
+        {
+          "offset": 3742,
+          "calleeDeclarations": [
+            {
+              "offset": 7755,
+              "kind": "VariableDeclaration",
+              "hash": "302a7c5155ace827029616df2af246cd52e8da02f604e856d4469f5c3ae9af9c"
+            }
+          ]
+        }
+      ],
+      "status": "STATIC_CALLEE_BINDINGS_RUNTIME_HOLD"
+    }
+  ],
+  "limitations": "Lexical declarations and ownership only, no evaluation of production JS or semantic runtime contract proof."
+}
