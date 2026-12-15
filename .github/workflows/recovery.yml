@@ -1,35 +1,12 @@
-name: Recovery V2.1 acceptance
+name: KONTU V3 runtime recovery
 on:
   push:
     branches: [recovery/production-audit]
   workflow_dispatch:
 permissions:
   contents: read
-  actions: read
 jobs:
-  deep-audit:
-    runs-on: ubuntu-latest
-    timeout-minutes: 12
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - uses: actions/download-artifact@v4
-        with:
-          name: deep-v2-metadata
-          run-id: 49483412634
-          github-token: ${{ github.token }}
-          path: evidence/v2-original
-      - run: npm install --no-audit --no-fund
-      - run: node scripts/classify-v21.mjs
-      - uses: actions/upload-artifact@v4
-        with:
-          name: v21-evidence
-          path: |
-            evidence/v2-original/
-            evidence/v21/
-  vite-control:
+  baseline:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -38,82 +15,83 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: git diff --exit-code 6ef1d56ab9b58eeb31c4651ad7b979dbffb731e3 HEAD -- src tests package.json tsconfig.json vite.config.ts index.html
+      - run: git diff --exit-code 73dd79c797addbe6a5dd8442f5af08e29f4be408 HEAD -- src tests package.json tsconfig.json vite.config.ts index.html apps/kontu-next/package-lock.json evidence/v2-original evidence/v21 evidence/cna-v21
       - run: npm install --no-audit --no-fund
-      - run: npm run typecheck
-      - run: npm test
-      - run: npm run build
-  next-app:
+      - run: npm run typecheck && npm test && npm run build
+  static:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Record official CLI version
+      - run: npm install --no-audit --no-fund
+      - run: node scripts/audit-runtime-v3.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-static
+          path: evidence/v3/runtime-static.json
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false --no-audit --no-fund playwright@1.56.1 pngjs@7.0.0 pixelmatch@7.1.0
+      - run: npx playwright install --with-deps chromium
+      - working-directory: apps/kontu-next
+        run: npm ci --no-audit --no-fund && npm run lint && npm run build && npm run typecheck
+      - name: Run local HTTP smoke and paired browser observations
         run: |
-          mkdir -p evidence/cna-v21
-          npx --yes create-next-app@latest --version | tee evidence/cna-v21/create-next-app-version.txt
-      - name: Install checked-in app
-        working-directory: apps/kontu-next
-        run: |
-          if test -f package-lock.json; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
-      - run: node scripts/verify-v21.mjs | tee evidence/cna-v21/resolved.txt
-      - name: Capture package lock
-        run: cp apps/kontu-next/package-lock.json evidence/cna-v21/
-      - name: Lint and build
-        working-directory: apps/kontu-next
-        run: |
-          npm run lint
-          npm run build
-          npm run typecheck
-      - name: HTTP smoke
-        working-directory: apps/kontu-next
-        run: |
-          npm run start -- --hostname 127.0.0.1 --port 3100 > "$RUNNER_TEMP/next-server.log" 2>&1 &
+          set -euo pipefail
+          (cd apps/kontu-next && exec npm run start -- --hostname 127.0.0.1 --port 3100) > "$RUNNER_TEMP/next-server.log" 2>&1 &
           pid=$!
           trap 'kill "$pid" 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do
             if curl -fsS http://127.0.0.1:3100/ >/dev/null; then break; fi
             sleep 1
           done
-          node "$GITHUB_WORKSPACE/scripts/smoke-next.mjs"
+          node scripts/smoke-next.mjs
+          node scripts/browser-v3.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v21-cna
-          path: evidence/cna-v21/
-  preserve-evidence:
-    needs: [deep-audit, vite-control, next-app]
+          name: v3-browser-metadata
+          path: evidence/v3/browser-report.json
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-screenshots
+          path: artifacts/v3/
+          if-no-files-found: warn
+  preserve:
+    needs: [baseline,static,browser]
     if: github.ref == 'refs/heads/recovery/production-audit'
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      actions: read
     steps:
       - uses: actions/checkout@v4
         with:
           ref: recovery/production-audit
       - uses: actions/download-artifact@v4
         with:
-          name: v21-evidence
-          path: evidence
+          name: v3-static
+          path: evidence/v3
       - uses: actions/download-artifact@v4
         with:
-          name: v21-cna
-          path: evidence/cna-v21
-      - name: Commit verified evidence only
-        run: |
+          name: v3-browser-metadata
+          path: evidence/v3
+      - run: |
           set -euo pipefail
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          test -f evidence/v2-original/deep-v2.json
-          test -f evidence/v2-original/deep-v2-modules.csv
-          test -f evidence/v21/classification.json
-          cp evidence/cna-v21/package-lock.json apps/kontu-next/package-lock.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add evidence/v2-original/deep-v2.json evidence/v2-original/deep-v2-modules.csv evidence/v21/classification.json evidence/v21/flight-crosswalk.csv evidence/v21/semantic-edges.csv evidence/cna-v21/create-next-app-version.txt evidence/cna-v21/resolved.txt apps/kontu-next/package-lock.json
+          git add evidence/v3/runtime-static.json evidence/v3/browser-report.json
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Record verified KONTU V2.1 audit evidence and npm lock"
+          git commit -m "Preserve KONTU V3 measured runtime evidence"
           git push origin HEAD:refs/heads/recovery/production-audit

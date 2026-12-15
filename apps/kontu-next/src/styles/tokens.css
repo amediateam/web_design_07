@@ -1,0 +1,14 @@
+/* Scalar values observed in production CSS SHA af0460fd21ec69888c90bcac318d26a9ed0cddc0b4c757da41c040b1afee5348.
+   Association with preview selectors is independent. Exact original cascade and ThemeSync HOLD. */
+:root{color-scheme:light;--recovery-bg:#fff;--recovery-surface:#f8f8f8;--recovery-card:#fff;--recovery-text:#1a1a1a;--recovery-muted:#616161;--recovery-border:#ebebeb;--recovery-action:#1a1a1a;--recovery-on-action:#fff;--recovery-focus:#0f6be0;--recovery-positive:#5bb98b;--recovery-chart:#43aa8b;--recovery-avatar:#dce8f4;--recovery-container:72rem;--recovery-radius:1rem}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--recovery-bg:#121212;--recovery-surface:#181818;--recovery-card:#1c1c1c;--recovery-text:#e6e6e6;--recovery-muted:#a3a3a3;--recovery-border:#2a2a2a;--recovery-action:#e6e6e6;--recovery-on-action:#121212;--recovery-avatar:#2a3a4d}}
+:root{background:var(--recovery-bg);color:var(--recovery-text)}
+.header,footer{max-width:var(--recovery-container)}
+.hero>p:not(.eyebrow),.eyebrow,.budget-title span,.metrics span,.mock-row small,.mini-mockup small{color:var(--recovery-muted)}
+.button{background:var(--recovery-action);color:var(--recovery-on-action)}
+.budget,.metrics div,.feature-grid article,.pricing-grid article,.mini-mockup,.header dialog,.menu-toggle{background:var(--recovery-card);color:var(--recovery-text);border-color:var(--recovery-border)}
+.faq details,footer,.mock-row{border-color:var(--recovery-border)}
+.mock-avatar{background:var(--recovery-avatar)}
+.mock-chart div{background:var(--recovery-chart)}
+.budget input[type=range],.mini-mockup progress,.pricing-grid input{accent-color:var(--recovery-action)}
+a:focus-visible,input:focus-visible,summary:focus-visible,button:focus-visible{outline-color:var(--recovery-focus)}
