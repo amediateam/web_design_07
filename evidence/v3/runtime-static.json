@@ -1,0 +1,278 @@
+{
+  "upstream": {
+    "r": "CommonJS require",
+    "i": "ESM import",
+    "s": "ESM export registration"
+  },
+  "assignments": [
+    {
+      "method": "s",
+      "offset": 1500,
+      "receiver": "Identifier",
+      "receiverText": "s",
+      "rhsKind": "Identifier",
+      "rhsName": "g",
+      "rhsHash": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29",
+      "digestMatch": true,
+      "status": "ASSIGNMENT_CANDIDATE"
+    },
+    {
+      "method": "i",
+      "offset": 3607,
+      "receiver": "Identifier",
+      "receiverText": "s",
+      "rhsKind": "Identifier",
+      "rhsName": "R",
+      "rhsHash": "8c2574892063f995fdf756bce07f46c1a5193e54cd52837ed91e32008ccf41ac",
+      "digestMatch": true,
+      "status": "ASSIGNMENT_CANDIDATE"
+    },
+    {
+      "method": "r",
+      "offset": 3719,
+      "receiver": "Identifier",
+      "receiverText": "s",
+      "rhsKind": "FunctionExpression",
+      "rhsName": null,
+      "rhsHash": "f90a728d85b19782c2d7c41c662034c2a19991a7c972d544739ffeeb63b5f335",
+      "digestMatch": true,
+      "status": "ASSIGNMENT_CANDIDATE"
+    }
+  ],
+  "missingIdSites": [
+    {
+      "id": "6695",
+      "chunk": "https://kontu.io/_next/static/chunks/03i8bpw8vb9dy.js",
+      "offset": 4077,
+      "parentKind": "ArrayLiteralExpression",
+      "parentProperty": null,
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "36190",
+      "chunk": "https://kontu.io/_next/static/chunks/03i8bpw8vb9dy.js",
+      "offset": 21927,
+      "parentKind": "ArrayLiteralExpression",
+      "parentProperty": null,
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "6695",
+      "chunk": "https://kontu.io/_next/static/chunks/3rcrz4cm4lfu4.js",
+      "offset": 7039,
+      "parentKind": "CallExpression",
+      "parentProperty": "r",
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "36190",
+      "chunk": "https://kontu.io/_next/static/chunks/3rcrz4cm4lfu4.js",
+      "offset": 7052,
+      "parentKind": "CallExpression",
+      "parentProperty": "r",
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "6695",
+      "chunk": "https://kontu.io/_next/static/chunks/3rcrz4cm4lfu4.js",
+      "offset": 15871,
+      "parentKind": "CallExpression",
+      "parentProperty": "r",
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "53018",
+      "chunk": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "offset": 12924,
+      "parentKind": "ArrayLiteralExpression",
+      "parentProperty": null,
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "53018",
+      "chunk": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "offset": 14437,
+      "parentKind": "CallExpression",
+      "parentProperty": "s",
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "19081",
+      "chunk": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "offset": 14445,
+      "parentKind": "ArrayLiteralExpression",
+      "parentProperty": null,
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "53018",
+      "chunk": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "offset": 14903,
+      "parentKind": "CallExpression",
+      "parentProperty": "i",
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "19081",
+      "chunk": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "offset": 19002,
+      "parentKind": "CallExpression",
+      "parentProperty": "s",
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "8267",
+      "chunk": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "offset": 19010,
+      "parentKind": "ArrayLiteralExpression",
+      "parentProperty": null,
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "53018",
+      "chunk": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "offset": 19042,
+      "parentKind": "CallExpression",
+      "parentProperty": "i",
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "37272",
+      "chunk": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "offset": 19234,
+      "parentKind": "ArrayLiteralExpression",
+      "parentProperty": null,
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "53018",
+      "chunk": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "offset": 19292,
+      "parentKind": "CallExpression",
+      "parentProperty": "i",
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "46014",
+      "chunk": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "offset": 19468,
+      "parentKind": "ArrayLiteralExpression",
+      "parentProperty": null,
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "595",
+      "chunk": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "offset": 23620,
+      "parentKind": "ArrayLiteralExpression",
+      "parentProperty": null,
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    },
+    {
+      "id": "595",
+      "chunk": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "offset": 24815,
+      "parentKind": "CallExpression",
+      "parentProperty": "s",
+      "digestMatch": true,
+      "status": "LITERAL_SITE_NOT_FACTORY_PROOF"
+    }
+  ],
+  "chunkRecords": [
+    {
+      "url": "https://kontu.io/_next/static/chunks/03i8bpw8vb9dy.js",
+      "digest": "fa3788b3c0ef1a88c7f62fac187e0e9b6b59c46a49298ac361781e0807e63a3f",
+      "match": true,
+      "parseDiagnostics": 0
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/0e1_gy_o4m7w-.js",
+      "digest": "b74c94c1116e8cc0af6155b3b28b70a2ff0027315b95d22c8ec1735dfa035b15",
+      "match": true,
+      "parseDiagnostics": 0
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/2doj_jeqpyfie.js",
+      "digest": "845c27263eac08055129ea4ebe899bc7fa801e1a04a79d2076f3e9182d7b04bf",
+      "match": true,
+      "parseDiagnostics": 0
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/3rcrz4cm4lfu4.js",
+      "digest": "65f783a7d12df8e12e7b528631e7767377e55c0a88a93a53dcf69cdaaa592213",
+      "match": true,
+      "parseDiagnostics": 0
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/turbopack-27u243h3tbor7.js",
+      "digest": "f80041a02fb0d6f7d3006642eadbb231c5a7120f90662c17b6ac84aeb6413c9a",
+      "match": true,
+      "parseDiagnostics": 0
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/0sait0cq01hol.js",
+      "digest": "9133cce39ece803d929a22b56d9a4a2116345d48f132a0396832f084854e800c",
+      "match": true,
+      "parseDiagnostics": 0
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "digest": "765dffd7c0119e8e001be661730d6d58767f6346a4c209b43fad830691c54183",
+      "match": true,
+      "parseDiagnostics": 0
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/3r3-bzxz2dvsr.js",
+      "digest": "2261f560922f5d197feb5257be691a0ca2f0908e7b0dfda15ae9f43289062bfe",
+      "match": true,
+      "parseDiagnostics": 0
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/06-d_ytieh385.js",
+      "digest": "6a3867a2602489815b92568bf6e5610f048ae05b191ef1e43255a3d8b0a87506",
+      "match": true,
+      "parseDiagnostics": 0
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "digest": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "match": true,
+      "parseDiagnostics": 0
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "chunks": 10,
+    "matching": 10,
+    "assignmentCandidates": 3,
+    "missingIdSites": 17,
+    "missingIdsWithSites": 8,
+    "unresolvedIds": [
+      "595",
+      "53018",
+      "46014",
+      "6695",
+      "8267",
+      "19081",
+      "37272",
+      "36190"
+    ],
+    "errors": 0
+  }
+}
