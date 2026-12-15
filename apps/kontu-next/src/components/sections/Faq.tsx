@@ -1,2 +1,5 @@
+'use client';
+import { useState } from 'react';
 const questions=[['Can I keep my existing budget?','Yes, choose the approach that works for you.'],['Is bank connection required?','The public site describes manual planning without bank connection.'],['Is export supported?','The live service describes CSV budget export.'],['What currencies are available?','The live service advertises support for more than 150 currencies.']];
-export function Faq(){return <section className="section faq"><h2>Common questions</h2>{questions.map(([q,a])=><details key={q}><summary>{q}</summary><p>{a}</p></details>)}</section>}
+// Original four aria-expanded buttons observed. Exact multi-open policy HOLD.
+export function Faq(){const [open,setOpen]=useState<number[]>([]);return <section className="section faq"><div className="wide-inner"><div className="section-copy"><h2>Common questions</h2></div><div className="faq-list">{questions.map(([q,a],i)=><div className="faq-item" key={q}><button type="button" aria-expanded={open.includes(i)} aria-controls={'faq-answer-'+i} onClick={()=>setOpen(old=>old.includes(i)?old.filter(v=>v!==i):[...old,i])}>{q}<span aria-hidden="true">{open.includes(i)?'−':'+'}</span></button><div id={'faq-answer-'+i} hidden={!open.includes(i)}><p>{a}</p></div></div>)}</div></div></section>}

@@ -1,4 +1,4 @@
-name: KONTU V3 runtime recovery
+name: KONTU V3.1 controlled geometry comparison
 on:
   push:
     branches: [recovery/production-audit]
@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: git diff --exit-code 73dd79c797addbe6a5dd8442f5af08e29f4be408 HEAD -- src tests package.json tsconfig.json vite.config.ts index.html apps/kontu-next/package-lock.json evidence/v2-original evidence/v21 evidence/cna-v21
+      - run: git diff --exit-code d333369d5986271b3e663159718332a55a187c0b HEAD -- src tests package.json tsconfig.json vite.config.ts index.html apps/kontu-next/package-lock.json evidence/v2-original evidence/v21 evidence/cna-v21 evidence/v3
       - run: npm install --no-audit --no-fund
       - run: npm run typecheck && npm test && npm run build
   static:
@@ -26,47 +26,54 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
-      - run: node scripts/audit-runtime-v3.mjs
+      - run: node scripts/runtime-semantic-v31.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v3-static
-          path: evidence/v3/runtime-static.json
+          name: v31-static
+          path: evidence/v31/runtime-semantic.json
   browser:
     runs-on: ubuntu-24.04
-    timeout-minutes: 18
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: npm install --no-save --package-lock=false --no-audit --no-fund playwright@1.56.1 pngjs@7.0.0 pixelmatch@7.1.0
       - run: npx playwright install --with-deps chromium
-      - working-directory: apps/kontu-next
-        run: npm ci --no-audit --no-fund && npm run lint && npm run build && npm run typecheck
-      - name: Run local HTTP smoke and paired browser observations
+      - name: Build frozen V3 and candidate
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/kontu-v3" d333369d5986271b3e663159718332a55a187c0b
+          (cd "$RUNNER_TEMP/kontu-v3/apps/kontu-next" && npm ci --no-audit --no-fund && npm run build)
+          (cd apps/kontu-next && npm ci --no-audit --no-fund && npm run lint && npm run build && npm run typecheck)
+      - name: Compare original, frozen control and candidate
         run: |
           set -euo pipefail
-          (cd apps/kontu-next && exec npm run start -- --hostname 127.0.0.1 --port 3100) > "$RUNNER_TEMP/next-server.log" 2>&1 &
-          pid=$!
-          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          (cd "$RUNNER_TEMP/kontu-v3/apps/kontu-next" && exec npm run start -- --hostname 127.0.0.1 --port 3101) > "$RUNNER_TEMP/control.log" 2>&1 &
+          p1=$!
+          (cd apps/kontu-next && exec npm run start -- --hostname 127.0.0.1 --port 3100) > "$RUNNER_TEMP/candidate.log" 2>&1 &
+          p2=$!
+          trap 'kill "$p1" "$p2" 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do
-            if curl -fsS http://127.0.0.1:3100/ >/dev/null; then break; fi
+            if curl -fsS http://127.0.0.1:3100/ >/dev/null && curl -fsS http://127.0.0.1:3101/ >/dev/null; then break; fi
             sleep 1
           done
           node scripts/smoke-next.mjs
-          node scripts/browser-v3.mjs
+          node scripts/browser-v31.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v3-browser-metadata
-          path: evidence/v3/browser-report.json
+          name: v31-browser
+          path: evidence/v31/browser-report.json
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v3-screenshots
-          path: artifacts/v3/
+          name: v31-screenshots
+          path: artifacts/v31/
           if-no-files-found: warn
   preserve:
     needs: [baseline,static,browser]
@@ -80,18 +87,18 @@ jobs:
           ref: recovery/production-audit
       - uses: actions/download-artifact@v4
         with:
-          name: v3-static
-          path: evidence/v3
+          name: v31-static
+          path: evidence/v31
       - uses: actions/download-artifact@v4
         with:
-          name: v3-browser-metadata
-          path: evidence/v3
+          name: v31-browser
+          path: evidence/v31
       - run: |
           set -euo pipefail
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add evidence/v3/runtime-static.json evidence/v3/browser-report.json
+          git add evidence/v31/runtime-semantic.json evidence/v31/browser-report.json
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Preserve KONTU V3 measured runtime evidence"
+          git commit -m "Preserve measured KONTU V3.1 control and candidate evidence"
           git push origin HEAD:refs/heads/recovery/production-audit
