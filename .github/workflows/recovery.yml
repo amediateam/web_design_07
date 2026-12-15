@@ -1,4 +1,4 @@
-name: KONTU V3.1 controlled geometry comparison
+name: KONTU V3.2 mockup differential acceptance
 on:
   push:
     branches: [recovery/production-audit]
@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: git diff --exit-code d333369d5986271b3e663159718332a55a187c0b HEAD -- src tests package.json tsconfig.json vite.config.ts index.html apps/kontu-next/package-lock.json evidence/v2-original evidence/v21 evidence/cna-v21 evidence/v3
+      - run: git diff --exit-code b5943d3c72706801c57d6ac22e41d56f15a06db7 HEAD -- src tests package.json tsconfig.json vite.config.ts index.html apps/kontu-next/package-lock.json evidence/v2-original evidence/v21 evidence/cna-v21 evidence/v3 evidence/v31
       - run: npm install --no-audit --no-fund
       - run: npm run typecheck && npm test && npm run build
   static:
@@ -26,12 +26,12 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
-      - run: node scripts/runtime-semantic-v31.mjs
+      - run: node scripts/runtime-semantic-v32.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v31-static
-          path: evidence/v31/runtime-semantic.json
+          name: v32-static
+          path: evidence/v32/runtime-semantic.json
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
@@ -44,9 +44,9 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --package-lock=false --no-audit --no-fund playwright@1.56.1 pngjs@7.0.0 pixelmatch@7.1.0
       - run: npx playwright install --with-deps chromium
-      - name: Build frozen V3 and candidate
+      - name: Build frozen V3.1 and candidate
         run: |
-          git worktree add --detach "$RUNNER_TEMP/kontu-v3" d333369d5986271b3e663159718332a55a187c0b
+          git worktree add --detach "$RUNNER_TEMP/kontu-v3" b5943d3c72706801c57d6ac22e41d56f15a06db7
           (cd "$RUNNER_TEMP/kontu-v3/apps/kontu-next" && npm ci --no-audit --no-fund && npm run build)
           (cd apps/kontu-next && npm ci --no-audit --no-fund && npm run lint && npm run build && npm run typecheck)
       - name: Compare original, frozen control and candidate
@@ -62,18 +62,18 @@ jobs:
             sleep 1
           done
           node scripts/smoke-next.mjs
-          node scripts/browser-v31.mjs
+          node scripts/browser-v32.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v31-browser
-          path: evidence/v31/browser-report.json
+          name: v32-browser
+          path: evidence/v32/browser-report.json
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v31-screenshots
-          path: artifacts/v31/
+          name: v32-screenshots
+          path: artifacts/v32/
           if-no-files-found: warn
   preserve:
     needs: [baseline,static,browser]
@@ -87,18 +87,18 @@ jobs:
           ref: recovery/production-audit
       - uses: actions/download-artifact@v4
         with:
-          name: v31-static
-          path: evidence/v31
+          name: v32-static
+          path: evidence/v32
       - uses: actions/download-artifact@v4
         with:
-          name: v31-browser
-          path: evidence/v31
+          name: v32-browser
+          path: evidence/v32
       - run: |
           set -euo pipefail
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add evidence/v31/runtime-semantic.json evidence/v31/browser-report.json
+          git add evidence/v32/runtime-semantic.json evidence/v32/browser-report.json
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Preserve measured KONTU V3.1 control and candidate evidence"
+          git commit -m "Preserve measured KONTU V3.2 control and candidate evidence"
           git push origin HEAD:refs/heads/recovery/production-audit
