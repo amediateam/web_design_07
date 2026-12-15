@@ -6,3 +6,5 @@ SegmentChart computes prefix sums without captured mutation, same SVG geometry. 
 Lexically trace IIFE-return arrays directly nested inside TURBOPACK push argument; record entries, new lexical calls and runtime consumer candidates. This proves structural flow, not full registration execution or r/i/s semantics. All previously recorded evidence immutable. No deployment, no account access.
 ## Acceptance
 Lint/build/browser results pending CI. Any visual regression remains HOLD; original exact animation paths, state machines, source map and runtime semantics not closed. No full-page pixel-diff claim.
+
+First V3.3 run 49487593143 static job failed with SyntaxError at line 21, missing closure for nested registration scan. Corrected and added Node syntax checks before analysis. No static results claimed from failed run.
