@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>KONTU V3.8 endpoint integration lab</title><style>body{font:16px system-ui;max-width:800px;margin:24px;color:#222}select,input[type=range]{width:100%;margin:12px 0}button{padding:10px;margin:4px}pre{white-space:pre-wrap;overflow-wrap:anywhere}#host{display:grid;overflow:hidden;min-height:60px;border:1px solid #ddd}#probe{height:30px;width:120px;transform-origin:0 0;background:#328b6a}svg{width:100%;height:30px}</style><h1>Motion Integration Laboratory</h1><p>Numeric probes of repeated observed tracks. Not the original UI.</p><label>Track<select id="tracks"></select></label><label>Time (ms)<input id="clock" type="range" min="0" max="3000" value="0" step="0.25"></label><button id="play">Play</button><button id="stop">Stop</button><button id="reset">Reset</button><div id="host"><div id="probe"></div></div><svg viewBox="0 0 150 30"><path id="path" d="M0 15H150" stroke="#328b6a" stroke-dasharray="150" stroke-width="4"/></svg><output id="value"></output><pre id="meta"></pre><script type="module">
+import {createIntegrationController} from './integration-v38.mjs';
+const data=await(await fetch('/evidence/v38/accepted-tracks.json')).json();const tracks=data.tracks,select=document.querySelector('#tracks'),clock=document.querySelector('#clock'),value=document.querySelector('#value'),pre=document.querySelector('#meta');let controller;
+const target=t=>document.querySelector(t.kind==='strokeDashoffset'?'#path':t.kind==='gridTemplateRows'?'#host':'#probe');
+for(const t of tracks){const option=document.createElement('option');option.value=t.id;option.textContent=t.viewport+' / '+t.section+' / '+t.kind+' / '+t.duration+' ms';select.append(option);}
+function current(){return tracks.find(t=>t.id===select.value);}
+function choose(){controller?.dispose();if(!current())return;const t=current();controller=createIntegrationController(target(t),t);clock.max=String(Math.max(1,t.delay+t.duration));clock.value='0';pre.textContent=JSON.stringify({id:t.id,target:t.target,status:t.status,sources:t.bySource},null,2);seek();}
+function seek(){if(controller)value.textContent=String(controller.seek(Number(clock.value)));}
+select.addEventListener('change',choose);clock.addEventListener('input',seek);
+document.querySelector('#play').onclick=()=>controller?.play(matchMedia('(prefers-reduced-motion: reduce)').matches);
+document.querySelector('#stop').onclick=()=>controller?.stop();
+document.querySelector('#reset').onclick=choose;
+window.addEventListener('pagehide',()=>controller?.dispose());choose();document.body.dataset.ready='true';
+</script></html>
