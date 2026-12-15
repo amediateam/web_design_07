@@ -1,0 +1,12 @@
+evidence,proposed_module,status
+homepage,src/pages/HomePage.tsx,INFERRED
+header and CTA,src/components/layout/Header.tsx,INFERRED
+budget example,src/components/budget/BudgetPreview.tsx,INFERRED
+five feature sections,src/components/sections/Features.tsx,INFERRED
+FAQ,src/components/sections/Faq.tsx,INFERRED
+pricing and billing control,src/components/sections/Pricing.tsx,INFERRED
+footer,src/components/layout/Footer.tsx,INFERRED
+external URLs,src/config/links.ts,OBSERVED_URLS
+demo calculation,src/utils/budget.ts,INDEPENDENT
+billing state,src/hooks/useBilling.ts,INDEPENDENT
+original API and router,,HOLD

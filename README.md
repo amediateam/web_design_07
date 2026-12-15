@@ -1,3 +1,5 @@
-# KONTU recovery workspace
+# KONTU recovery workspace V1
+Independent React/Vite reconstruction scaffold for the public marketing site. See RECOVERY_V1.md for evidence and limitations.
 
-Evidence-first reconstruction of the public marketing site at https://kontu.io/. This initial commit establishes the empty repository baseline. Original source code, framework and parity are not yet verified. No deployment is configured. Recovery work takes place on `recovery/production-audit`.
+Node 22: npm install; npm run dev; npm run typecheck; npm test; npm run build.
+Run `npm run audit:production` to discover public JS/CSS and source maps. Metadata is saved in evidence/production-audit.json. Original source bytes are not published. No authenticated application requests or deployment. 
