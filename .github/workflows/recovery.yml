@@ -1,11 +1,10 @@
-name: KONTU V3.4 evidence consolidation
+name: KONTU V3.4 accepted default rollback verification
 on:
   push:
     branches: [recovery/production-audit]
   workflow_dispatch:
 permissions:
   contents: read
-  actions: read
 jobs:
   baseline:
     runs-on: ubuntu-24.04
@@ -16,98 +15,80 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: git diff --exit-code b5943d3c72706801c57d6ac22e41d56f15a06db7 HEAD -- src tests package.json tsconfig.json vite.config.ts index.html apps/kontu-next/package-lock.json evidence/v2-original evidence/v21 evidence/cna-v21 evidence/v3 evidence/v31
+      - run: git diff --exit-code 3f12d86d3a5f3dde49524848750bb48da769c8f8 HEAD -- src tests package.json tsconfig.json vite.config.ts index.html evidence
+      - name: Verify all pre-existing accepted app files
+        run: |
+          set -euo pipefail
+          git ls-tree -r --name-only b5943d3c72706801c57d6ac22e41d56f15a06db7 apps/kontu-next | while IFS= read -r file; do
+            git diff --exit-code b5943d3c72706801c57d6ac22e41d56f15a06db7 HEAD -- "$file"
+          done
       - run: npm install --no-audit --no-fund
       - run: npm run typecheck && npm test && npm run build
-  consolidate:
+  browser:
     runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - uses: actions/download-artifact@v4
-        with:
-          name: v32-static
-          run-id: 49487218099
-          github-token: ${{ github.token }}
-          path: evidence/v32
-      - uses: actions/download-artifact@v4
-        with:
-          name: v33-static
-          run-id: 49487693103
-          github-token: ${{ github.token }}
-          path: evidence/v33
-      - run: node --check scripts/consolidate-v34.mjs && node --check scripts/motion-oracle-v34.mjs && node --check scripts/accept-v34.mjs
-      - run: node scripts/consolidate-v34.mjs
-      - uses: actions/upload-artifact@v4
-        with:
-          name: v34-graph
-          path: |
-            evidence/v32/runtime-semantic.json
-            evidence/v33/runtime-semantic.json
-            evidence/v34/
-  motion:
-    runs-on: ubuntu-24.04
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - name: Download prior browser observations
-        id: prior
-        continue-on-error: true
-        uses: actions/download-artifact@v4
-        with:
-          name: v33-browser
-          run-id: 49487693103
-          github-token: ${{ github.token }}
-          path: evidence/v33
-      - name: Analyze actual measurements
-        if: steps.prior.outcome == 'success'
+      - run: node --check scripts/browser-v34-rollback.mjs && node --check scripts/accept-v34-rollback.mjs
+      - run: npm install --no-save --package-lock=false --no-audit --no-fund playwright@1.56.1 pngjs@7.0.0 pixelmatch@7.1.0
+      - run: npx playwright install --with-deps chromium
+      - name: Build frozen control and restored default
         run: |
-          node scripts/motion-oracle-v34.mjs
-          node scripts/accept-v34.mjs
-      - name: Explicit missing evidence
-        if: steps.prior.outcome != 'success'
+          git worktree add --detach "$RUNNER_TEMP/kontu-control" b5943d3c72706801c57d6ac22e41d56f15a06db7
+          (cd "$RUNNER_TEMP/kontu-control/apps/kontu-next" && npm ci --no-audit --no-fund && npm run build)
+          (cd apps/kontu-next && npm ci --no-audit --no-fund && npm run lint && npm run build && npm run typecheck)
+      - name: Verify restored default against frozen control
         run: |
-          mkdir -p evidence/v34
-          printf '%s\n' '{"status":"HOLD_BROWSER_ARTIFACT_UNAVAILABLE","run":49487693103}' > evidence/v34/browser-intake-hold.json
+          set -euo pipefail
+          (cd "$RUNNER_TEMP/kontu-control/apps/kontu-next" && exec npm run start -- --hostname 127.0.0.1 --port 3101) > "$RUNNER_TEMP/control.log" 2>&1 &
+          p1=$!
+          (cd apps/kontu-next && exec npm run start -- --hostname 127.0.0.1 --port 3100) > "$RUNNER_TEMP/candidate.log" 2>&1 &
+          p2=$!
+          trap 'kill "$p1" "$p2" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:3100/ >/dev/null && curl -fsS http://127.0.0.1:3101/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/smoke-next.mjs
+          node scripts/browser-v34-rollback.mjs
+          node scripts/accept-v34-rollback.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v34-motion
-          path: |
-            evidence/v33/browser-report.json
-            evidence/v33/acceptance.json
-            evidence/v34/
+          name: v34-rollback
+          path: evidence/v34/rollback/
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v34-rollback-screenshots
+          path: artifacts/v34-rollback/
+          if-no-files-found: warn
   preserve:
-    needs: [baseline,consolidate,motion]
-    if: always() && needs.baseline.result == 'success' && needs.consolidate.result == 'success' && github.ref == 'refs/heads/recovery/production-audit'
+    needs: [baseline,browser]
+    if: always() && needs.baseline.result == 'success' && github.ref == 'refs/heads/recovery/production-audit'
     runs-on: ubuntu-24.04
     permissions:
       contents: write
-      actions: read
     steps:
       - uses: actions/checkout@v4
         with:
           ref: recovery/production-audit
       - uses: actions/download-artifact@v4
         with:
-          name: v34-graph
-          path: evidence
-      - uses: actions/download-artifact@v4
-        continue-on-error: true
-        with:
-          name: v34-motion
-          path: evidence
+          name: v34-rollback
+          path: evidence/v34/rollback
       - run: |
           set -euo pipefail
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          test -f evidence/v34/module-graph.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add evidence/v32 evidence/v33 evidence/v34
+          git add evidence/v34/rollback
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Preserve KONTU V3.4 consolidated evidence"
+          git commit -m "Preserve V3.4 rollback verification"
           git push origin HEAD:refs/heads/recovery/production-audit

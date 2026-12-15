@@ -1,0 +1,11 @@
+import {readFile,writeFile} from 'node:fs/promises';import assert from 'node:assert/strict';
+const p='evidence/v34/rollback/';
+const r=JSON.parse(await readFile(p+'browser-report.json','utf8'));
+const pairs=r.comparisons.filter(c=>c.kind==='local').map(c=>{const b=r.comparisons.find(x=>x.kind==='control'&&x.viewport===c.viewport&&x.scheme===c.scheme);assert.ok(b);return {viewport:c.viewport,scheme:c.scheme,before:b.fraction,after:c.fraction,delta:c.fraction-b.fraction,pageHeightBefore:b.pageHeightError,pageHeightAfter:c.pageHeightError,heroYError:c.heroYError,heroFontError:c.heroFontError};});
+assert.equal(pairs.length,6);
+const failures=pairs.filter(x=>x.delta>0.000001||x.pageHeightAfter>x.pageHeightBefore+1);
+const checks=r.interactions.filter(x=>x.kind==='local').flatMap(x=>x.checks);
+assert.equal(checks.length,7);
+const status=failures.length||checks.some(x=>x.status!=='PASS')||r.summary.localPageErrors?'ROLLBACK_HOLD':'PASS_SAMPLED_ROLLBACK';
+const report={status,pairs,failures,checks,limitations:'V3.1 restored default, not full original parity. V3.3 remains rejected experimental candidate.'};
+await writeFile(p+'acceptance.json',JSON.stringify(report,null,2)+'\n');console.log('V34_ROLLBACK '+JSON.stringify(report));if(status!=='PASS_SAMPLED_ROLLBACK')process.exitCode=1;
