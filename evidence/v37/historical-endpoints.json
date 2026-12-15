@@ -1,0 +1,1212 @@
+{
+  "summary": {
+    "observations": 240,
+    "uniqueTracks": 18,
+    "repeatedTracks": 18,
+    "rolling585": 0,
+    "opacity146": 0,
+    "byProperty": {
+      "opacity": 12,
+      "transform": 6,
+      "width": 0,
+      "height": 0,
+      "gridTemplateRows": 0,
+      "strokeDashoffset": 0
+    },
+    "sequences": 0,
+    "transitionIntervals": 0,
+    "gaps": {}
+  },
+  "tracks": [
+    {
+      "id": "145e3fc3a7f65706f7a9",
+      "viewport": "desktop",
+      "section": 1,
+      "property": "opacity",
+      "kind": "opacity",
+      "unit": "",
+      "from": 0,
+      "to": 1,
+      "duration": 450,
+      "delay": 1110,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.33, 1, 0.68, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:1/span:1",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:1/span:1"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "1b1eea481baf50d7c5ff",
+      "viewport": "desktop",
+      "section": 1,
+      "property": "opacity",
+      "kind": "opacity",
+      "unit": "",
+      "from": 0,
+      "to": 1,
+      "duration": 450,
+      "delay": 1190,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "f697d3915c436911ab37",
+      "viewport": "desktop",
+      "section": 1,
+      "property": "transform",
+      "kind": "translateY",
+      "unit": "px",
+      "from": 6,
+      "to": 0,
+      "duration": 450,
+      "delay": 1190,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "78ebde9654047fcb1faf",
+      "viewport": "desktop",
+      "section": 1,
+      "property": "opacity",
+      "kind": "opacity",
+      "unit": "",
+      "from": 0,
+      "to": 1,
+      "duration": 450,
+      "delay": 1470,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.33, 1, 0.68, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:1/span:1",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:1/span:1"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "2488660f791936239110",
+      "viewport": "desktop",
+      "section": 1,
+      "property": "opacity",
+      "kind": "opacity",
+      "unit": "",
+      "from": 0,
+      "to": 1,
+      "duration": 450,
+      "delay": 1550,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "6444b67a07c7a9ee9094",
+      "viewport": "desktop",
+      "section": 1,
+      "property": "transform",
+      "kind": "translateY",
+      "unit": "px",
+      "from": 6,
+      "to": 0,
+      "duration": 450,
+      "delay": 1550,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "ca02192b778ec74468c2",
+      "viewport": "desktop",
+      "section": 1,
+      "property": "opacity",
+      "kind": "opacity",
+      "unit": "",
+      "from": 0,
+      "to": 1,
+      "duration": 450,
+      "delay": 1830,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.33, 1, 0.68, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:1/span:1",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:1/span:1"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "968c12d2670f35a4ea6f",
+      "viewport": "desktop",
+      "section": 1,
+      "property": "opacity",
+      "kind": "opacity",
+      "unit": "",
+      "from": 0,
+      "to": 1,
+      "duration": 450,
+      "delay": 1910,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "7cee3be149091fda0bf2",
+      "viewport": "desktop",
+      "section": 1,
+      "property": "transform",
+      "kind": "translateY",
+      "unit": "px",
+      "from": 6,
+      "to": 0,
+      "duration": 450,
+      "delay": 1910,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "desktop",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "5166e4138878c6e3dc34",
+      "viewport": "mobile",
+      "section": 1,
+      "property": "opacity",
+      "kind": "opacity",
+      "unit": "",
+      "from": 0,
+      "to": 1,
+      "duration": 450,
+      "delay": 1110,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.33, 1, 0.68, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:1/span:1",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:1/span:1"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "0b93b844fc35b8e80ac7",
+      "viewport": "mobile",
+      "section": 1,
+      "property": "opacity",
+      "kind": "opacity",
+      "unit": "",
+      "from": 0,
+      "to": 1,
+      "duration": 450,
+      "delay": 1190,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "2eafd7bf9d5661b593a0",
+      "viewport": "mobile",
+      "section": 1,
+      "property": "transform",
+      "kind": "translateY",
+      "unit": "px",
+      "from": 6,
+      "to": 0,
+      "duration": 450,
+      "delay": 1190,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:0/span:2"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "3d3cfba25ee3b1a62ffc",
+      "viewport": "mobile",
+      "section": 1,
+      "property": "opacity",
+      "kind": "opacity",
+      "unit": "",
+      "from": 0,
+      "to": 1,
+      "duration": 450,
+      "delay": 1470,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.33, 1, 0.68, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:1/span:1",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:1/span:1"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "4f992aae5393610229f4",
+      "viewport": "mobile",
+      "section": 1,
+      "property": "opacity",
+      "kind": "opacity",
+      "unit": "",
+      "from": 0,
+      "to": 1,
+      "duration": 450,
+      "delay": 1550,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "7bd32c942642c17232b9",
+      "viewport": "mobile",
+      "section": 1,
+      "property": "transform",
+      "kind": "translateY",
+      "unit": "px",
+      "from": 6,
+      "to": 0,
+      "duration": 450,
+      "delay": 1550,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:1/span:2"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "9c2a900f5353f007e0eb",
+      "viewport": "mobile",
+      "section": 1,
+      "property": "opacity",
+      "kind": "opacity",
+      "unit": "",
+      "from": 0,
+      "to": 1,
+      "duration": 450,
+      "delay": 1830,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.33, 1, 0.68, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:1/span:1",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:1/span:1",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:1/span:1"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "39d2579775fe8aa50500",
+      "viewport": "mobile",
+      "section": 1,
+      "property": "opacity",
+      "kind": "opacity",
+      "unit": "",
+      "from": 0,
+      "to": 1,
+      "duration": 450,
+      "delay": 1910,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    },
+    {
+      "id": "fe2a871f6bca9e9fe9fa",
+      "viewport": "mobile",
+      "section": 1,
+      "property": "transform",
+      "kind": "translateY",
+      "unit": "px",
+      "from": 6,
+      "to": 0,
+      "duration": 450,
+      "delay": 1910,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "sources": [
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 1,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 2,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 3,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 4,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        },
+        {
+          "path": "evidence/v36/original-observations.json",
+          "run": 5,
+          "viewport": "mobile",
+          "section": 1,
+          "sample": 0,
+          "target": "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2",
+          "animationId": null
+        }
+      ],
+      "targets": [
+        "div:0/div:0/div:0/div:1/div:1/div:1/div:2/div:2/span:2"
+      ],
+      "independentRuns": 5,
+      "status": "REPEATED_ENDPOINT_CANDIDATE"
+    }
+  ],
+  "sequences": [],
+  "limitations": "Repeated signatures across five run numbers, not proof of stable DOM identity or full original physics. Missing/unsupported endpoints retained as gaps."
+}
