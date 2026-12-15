@@ -1,4 +1,4 @@
-name: KONTU V3.2 mockup differential acceptance
+name: KONTU V3.3 timeline and registration acceptance
 on:
   push:
     branches: [recovery/production-audit]
@@ -26,12 +26,12 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
-      - run: node scripts/runtime-semantic-v32.mjs
+      - run: node scripts/runtime-semantic-v33.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v32-static
-          path: evidence/v32/runtime-semantic.json
+          name: v33-static
+          path: evidence/v33/runtime-semantic.json
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
@@ -62,18 +62,21 @@ jobs:
             sleep 1
           done
           node scripts/smoke-next.mjs
-          node scripts/browser-v32.mjs
+          node scripts/browser-v33.mjs
+          node scripts/accept-v33.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v32-browser
-          path: evidence/v32/browser-report.json
+          name: v33-browser
+          path: |
+            evidence/v33/browser-report.json
+            evidence/v33/acceptance.json
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v32-screenshots
-          path: artifacts/v32/
+          name: v33-screenshots
+          path: artifacts/v33/
           if-no-files-found: warn
   preserve:
     needs: [baseline,static,browser]
@@ -81,24 +84,31 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      actions: read
     steps:
       - uses: actions/checkout@v4
         with:
           ref: recovery/production-audit
       - uses: actions/download-artifact@v4
         with:
-          name: v32-static
-          path: evidence/v32
+          name: v33-static
+          path: evidence/v33
       - uses: actions/download-artifact@v4
         with:
-          name: v32-browser
+          name: v33-browser
+          path: evidence/v33
+      - uses: actions/download-artifact@v4
+        with:
+          name: v32-static
+          run-id: 49487218099
+          github-token: ${{ github.token }}
           path: evidence/v32
       - run: |
           set -euo pipefail
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add evidence/v32/runtime-semantic.json evidence/v32/browser-report.json
+          git add evidence/v33/runtime-semantic.json evidence/v33/browser-report.json evidence/v33/acceptance.json evidence/v32/runtime-semantic.json
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Preserve measured KONTU V3.2 control and candidate evidence"
+          git commit -m "Preserve measured KONTU V3.3 control and candidate evidence"
           git push origin HEAD:refs/heads/recovery/production-audit
