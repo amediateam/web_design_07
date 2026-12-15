@@ -1,0 +1,2082 @@
+{
+  "sourceSha256": "2b3ab7667caedbcdb16238dc11c87c9138326319446a5bce7486d911e2d3cf76",
+  "profiles": [
+    {
+      "component": "HeroMockup",
+      "viewport": "desktop",
+      "samples": [
+        {
+          "index": 0,
+          "ms": 0,
+          "tags": {
+            "div": 47,
+            "span": 301,
+            "svg": 9,
+            "path": 10,
+            "rect": 1,
+            "ul": 1,
+            "li": 4
+          },
+          "svgCount": 9,
+          "controls": [],
+          "animationCount": 50,
+          "scrollY": 180
+        },
+        {
+          "index": 1,
+          "ms": 136.39999999999418,
+          "tags": {
+            "div": 47,
+            "span": 301,
+            "svg": 9,
+            "path": 10,
+            "rect": 1,
+            "ul": 1,
+            "li": 4
+          },
+          "svgCount": 9,
+          "controls": [],
+          "animationCount": 48,
+          "scrollY": 180
+        },
+        {
+          "index": 2,
+          "ms": 310.8999999999942,
+          "tags": {
+            "div": 47,
+            "span": 301,
+            "svg": 9,
+            "path": 10,
+            "rect": 1,
+            "ul": 1,
+            "li": 4
+          },
+          "svgCount": 9,
+          "controls": [],
+          "animationCount": 48,
+          "scrollY": 180
+        },
+        {
+          "index": 3,
+          "ms": 582.3999999999942,
+          "tags": {
+            "div": 47,
+            "span": 301,
+            "svg": 9,
+            "path": 10,
+            "rect": 1,
+            "ul": 1,
+            "li": 4
+          },
+          "svgCount": 9,
+          "controls": [],
+          "animationCount": 46,
+          "scrollY": 180
+        },
+        {
+          "index": 4,
+          "ms": 1110.6000000000058,
+          "tags": {
+            "div": 47,
+            "span": 305,
+            "svg": 9,
+            "path": 10,
+            "rect": 1,
+            "ul": 1,
+            "li": 4
+          },
+          "svgCount": 9,
+          "controls": [],
+          "animationCount": 71,
+          "scrollY": 180
+        }
+      ]
+    },
+    {
+      "component": "Planning",
+      "viewport": "desktop",
+      "samples": [
+        {
+          "index": 0,
+          "ms": 0,
+          "tags": {
+            "div": 19,
+            "p": 2,
+            "span": 75,
+            "h2": 1,
+            "button": 1,
+            "svg": 1,
+            "path": 1
+          },
+          "svgCount": 1,
+          "controls": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "pressed": null,
+              "expanded": null
+            }
+          ],
+          "animationCount": 0,
+          "scrollY": 1044
+        },
+        {
+          "index": 1,
+          "ms": 105,
+          "tags": {
+            "div": 19,
+            "p": 2,
+            "span": 75,
+            "h2": 1,
+            "button": 1,
+            "svg": 1,
+            "path": 1
+          },
+          "svgCount": 1,
+          "controls": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "pressed": null,
+              "expanded": null
+            }
+          ],
+          "animationCount": 1,
+          "scrollY": 1044
+        },
+        {
+          "index": 2,
+          "ms": 265.6000000000058,
+          "tags": {
+            "div": 19,
+            "p": 2,
+            "span": 75,
+            "h2": 1,
+            "button": 1,
+            "svg": 1,
+            "path": 1
+          },
+          "svgCount": 1,
+          "controls": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "pressed": null,
+              "expanded": null
+            }
+          ],
+          "animationCount": 3,
+          "scrollY": 1044
+        },
+        {
+          "index": 3,
+          "ms": 522.5,
+          "tags": {
+            "div": 19,
+            "p": 2,
+            "span": 75,
+            "h2": 1,
+            "button": 1,
+            "svg": 1,
+            "path": 1
+          },
+          "svgCount": 1,
+          "controls": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "pressed": null,
+              "expanded": null
+            }
+          ],
+          "animationCount": 2,
+          "scrollY": 1044
+        },
+        {
+          "index": 4,
+          "ms": 1029.7000000000116,
+          "tags": {
+            "div": 19,
+            "p": 2,
+            "span": 75,
+            "h2": 1,
+            "button": 1,
+            "svg": 1,
+            "path": 1
+          },
+          "svgCount": 1,
+          "controls": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "pressed": null,
+              "expanded": null
+            }
+          ],
+          "animationCount": 2,
+          "scrollY": 1044
+        }
+      ]
+    },
+    {
+      "component": "MembersMockup",
+      "viewport": "desktop",
+      "samples": [
+        {
+          "index": 0,
+          "ms": 0,
+          "tags": {
+            "div": 26,
+            "p": 2,
+            "span": 101,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 1842
+        },
+        {
+          "index": 1,
+          "ms": 104.89999999999418,
+          "tags": {
+            "div": 26,
+            "p": 2,
+            "span": 101,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 1842
+        },
+        {
+          "index": 2,
+          "ms": 259.79999999998836,
+          "tags": {
+            "div": 26,
+            "p": 2,
+            "span": 101,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 1842
+        },
+        {
+          "index": 3,
+          "ms": 515.8999999999942,
+          "tags": {
+            "div": 26,
+            "p": 2,
+            "span": 101,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 2,
+          "scrollY": 1842
+        },
+        {
+          "index": 4,
+          "ms": 1022.1999999999971,
+          "tags": {
+            "div": 26,
+            "p": 2,
+            "span": 101,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 1842
+        }
+      ]
+    },
+    {
+      "component": "ProjectMockup",
+      "viewport": "desktop",
+      "samples": [
+        {
+          "index": 0,
+          "ms": 0,
+          "tags": {
+            "div": 23,
+            "p": 2,
+            "span": 46,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 2728
+        },
+        {
+          "index": 1,
+          "ms": 107.39999999999418,
+          "tags": {
+            "div": 23,
+            "p": 2,
+            "span": 54,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 25,
+          "scrollY": 2728
+        },
+        {
+          "index": 2,
+          "ms": 271.79999999998836,
+          "tags": {
+            "div": 23,
+            "p": 2,
+            "span": 54,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 25,
+          "scrollY": 2728
+        },
+        {
+          "index": 3,
+          "ms": 537.1999999999971,
+          "tags": {
+            "div": 23,
+            "p": 2,
+            "span": 50,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 19,
+          "scrollY": 2728
+        },
+        {
+          "index": 4,
+          "ms": 1052.8999999999942,
+          "tags": {
+            "div": 23,
+            "p": 2,
+            "span": 64,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 48,
+          "scrollY": 2728
+        }
+      ]
+    },
+    {
+      "component": "InsightsMockup",
+      "viewport": "desktop",
+      "samples": [
+        {
+          "index": 0,
+          "ms": 0,
+          "tags": {
+            "div": 6,
+            "p": 2,
+            "span": 5,
+            "h2": 1,
+            "svg": 2,
+            "g": 24,
+            "line": 10,
+            "text": 40,
+            "defs": 6,
+            "clippath": 6,
+            "rect": 38,
+            "path": 30
+          },
+          "svgCount": 2,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 3588
+        },
+        {
+          "index": 1,
+          "ms": 105,
+          "tags": {
+            "div": 6,
+            "p": 2,
+            "span": 5,
+            "h2": 1,
+            "svg": 2,
+            "g": 24,
+            "line": 10,
+            "text": 40,
+            "defs": 6,
+            "clippath": 6,
+            "rect": 38,
+            "path": 30
+          },
+          "svgCount": 2,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 3588
+        },
+        {
+          "index": 2,
+          "ms": 259.79999999998836,
+          "tags": {
+            "div": 6,
+            "p": 2,
+            "span": 5,
+            "h2": 1,
+            "svg": 2,
+            "g": 24,
+            "line": 10,
+            "text": 40,
+            "defs": 6,
+            "clippath": 6,
+            "rect": 38,
+            "path": 30
+          },
+          "svgCount": 2,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 3588
+        },
+        {
+          "index": 3,
+          "ms": 515.1999999999971,
+          "tags": {
+            "div": 6,
+            "p": 2,
+            "span": 5,
+            "h2": 1,
+            "svg": 2,
+            "g": 24,
+            "line": 10,
+            "text": 40,
+            "defs": 6,
+            "clippath": 6,
+            "rect": 38,
+            "path": 30
+          },
+          "svgCount": 2,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 3588
+        },
+        {
+          "index": 4,
+          "ms": 1021,
+          "tags": {
+            "div": 6,
+            "p": 2,
+            "span": 5,
+            "h2": 1,
+            "svg": 2,
+            "g": 24,
+            "line": 10,
+            "text": 40,
+            "defs": 6,
+            "clippath": 6,
+            "rect": 38,
+            "path": 30
+          },
+          "svgCount": 2,
+          "controls": [],
+          "animationCount": 19,
+          "scrollY": 3588
+        }
+      ]
+    },
+    {
+      "component": "Currency",
+      "viewport": "desktop",
+      "samples": [
+        {
+          "index": 0,
+          "ms": 0,
+          "tags": {
+            "div": 23,
+            "p": 2,
+            "span": 36,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 4419
+        },
+        {
+          "index": 1,
+          "ms": 105.10000000000582,
+          "tags": {
+            "div": 25,
+            "p": 2,
+            "span": 41,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 8,
+          "scrollY": 4419
+        },
+        {
+          "index": 2,
+          "ms": 264.5,
+          "tags": {
+            "div": 25,
+            "p": 2,
+            "span": 41,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 8,
+          "scrollY": 4419
+        },
+        {
+          "index": 3,
+          "ms": 527.1999999999971,
+          "tags": {
+            "div": 25,
+            "p": 2,
+            "span": 39,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 5,
+          "scrollY": 4419
+        },
+        {
+          "index": 4,
+          "ms": 1035,
+          "tags": {
+            "div": 23,
+            "p": 2,
+            "span": 36,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 2,
+          "scrollY": 4419
+        }
+      ]
+    },
+    {
+      "component": "HeroMockup",
+      "viewport": "mobile",
+      "samples": [
+        {
+          "index": 0,
+          "ms": 0,
+          "tags": {
+            "div": 47,
+            "span": 301,
+            "svg": 9,
+            "path": 10,
+            "rect": 1,
+            "ul": 1,
+            "li": 4
+          },
+          "svgCount": 9,
+          "controls": [],
+          "animationCount": 50,
+          "scrollY": 80
+        },
+        {
+          "index": 1,
+          "ms": 129,
+          "tags": {
+            "div": 47,
+            "span": 301,
+            "svg": 9,
+            "path": 10,
+            "rect": 1,
+            "ul": 1,
+            "li": 4
+          },
+          "svgCount": 9,
+          "controls": [],
+          "animationCount": 48,
+          "scrollY": 80
+        },
+        {
+          "index": 2,
+          "ms": 305.29999999998836,
+          "tags": {
+            "div": 47,
+            "span": 301,
+            "svg": 9,
+            "path": 10,
+            "rect": 1,
+            "ul": 1,
+            "li": 4
+          },
+          "svgCount": 9,
+          "controls": [],
+          "animationCount": 48,
+          "scrollY": 80
+        },
+        {
+          "index": 3,
+          "ms": 576.8999999999942,
+          "tags": {
+            "div": 47,
+            "span": 301,
+            "svg": 9,
+            "path": 10,
+            "rect": 1,
+            "ul": 1,
+            "li": 4
+          },
+          "svgCount": 9,
+          "controls": [],
+          "animationCount": 46,
+          "scrollY": 80
+        },
+        {
+          "index": 4,
+          "ms": 1113.2999999999884,
+          "tags": {
+            "div": 47,
+            "span": 307,
+            "svg": 9,
+            "path": 10,
+            "rect": 1,
+            "ul": 1,
+            "li": 4
+          },
+          "svgCount": 9,
+          "controls": [],
+          "animationCount": 66,
+          "scrollY": 80
+        }
+      ]
+    },
+    {
+      "component": "Planning",
+      "viewport": "mobile",
+      "samples": [
+        {
+          "index": 0,
+          "ms": 0,
+          "tags": {
+            "div": 19,
+            "p": 2,
+            "span": 75,
+            "h2": 1,
+            "button": 1,
+            "svg": 1,
+            "path": 1
+          },
+          "svgCount": 1,
+          "controls": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "pressed": null,
+              "expanded": null
+            }
+          ],
+          "animationCount": 0,
+          "scrollY": 825
+        },
+        {
+          "index": 1,
+          "ms": 105.69999999998254,
+          "tags": {
+            "div": 19,
+            "p": 2,
+            "span": 75,
+            "h2": 1,
+            "button": 1,
+            "svg": 1,
+            "path": 1
+          },
+          "svgCount": 1,
+          "controls": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "pressed": null,
+              "expanded": null
+            }
+          ],
+          "animationCount": 1,
+          "scrollY": 825
+        },
+        {
+          "index": 2,
+          "ms": 265.69999999998254,
+          "tags": {
+            "div": 19,
+            "p": 2,
+            "span": 75,
+            "h2": 1,
+            "button": 1,
+            "svg": 1,
+            "path": 1
+          },
+          "svgCount": 1,
+          "controls": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "pressed": null,
+              "expanded": null
+            }
+          ],
+          "animationCount": 3,
+          "scrollY": 825
+        },
+        {
+          "index": 3,
+          "ms": 523.1999999999825,
+          "tags": {
+            "div": 19,
+            "p": 2,
+            "span": 75,
+            "h2": 1,
+            "button": 1,
+            "svg": 1,
+            "path": 1
+          },
+          "svgCount": 1,
+          "controls": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "pressed": null,
+              "expanded": null
+            }
+          ],
+          "animationCount": 2,
+          "scrollY": 825
+        },
+        {
+          "index": 4,
+          "ms": 1029.1999999999825,
+          "tags": {
+            "div": 19,
+            "p": 2,
+            "span": 75,
+            "h2": 1,
+            "button": 1,
+            "svg": 1,
+            "path": 1
+          },
+          "svgCount": 1,
+          "controls": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "pressed": null,
+              "expanded": null
+            }
+          ],
+          "animationCount": 2,
+          "scrollY": 825
+        }
+      ]
+    },
+    {
+      "component": "MembersMockup",
+      "viewport": "mobile",
+      "samples": [
+        {
+          "index": 0,
+          "ms": 0,
+          "tags": {
+            "div": 26,
+            "p": 2,
+            "span": 101,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 1398
+        },
+        {
+          "index": 1,
+          "ms": 105,
+          "tags": {
+            "div": 26,
+            "p": 2,
+            "span": 101,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 1398
+        },
+        {
+          "index": 2,
+          "ms": 259.9000000000233,
+          "tags": {
+            "div": 26,
+            "p": 2,
+            "span": 101,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 1398
+        },
+        {
+          "index": 3,
+          "ms": 514.7000000000116,
+          "tags": {
+            "div": 26,
+            "p": 2,
+            "span": 101,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 2,
+          "scrollY": 1398
+        },
+        {
+          "index": 4,
+          "ms": 1020.9000000000233,
+          "tags": {
+            "div": 26,
+            "p": 2,
+            "span": 101,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 1398
+        }
+      ]
+    },
+    {
+      "component": "ProjectMockup",
+      "viewport": "mobile",
+      "samples": [
+        {
+          "index": 0,
+          "ms": 0,
+          "tags": {
+            "div": 23,
+            "p": 2,
+            "span": 46,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 2160
+        },
+        {
+          "index": 1,
+          "ms": 106.89999999999418,
+          "tags": {
+            "div": 23,
+            "p": 2,
+            "span": 54,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 25,
+          "scrollY": 2160
+        },
+        {
+          "index": 2,
+          "ms": 270.79999999998836,
+          "tags": {
+            "div": 23,
+            "p": 2,
+            "span": 54,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 25,
+          "scrollY": 2160
+        },
+        {
+          "index": 3,
+          "ms": 532.8999999999942,
+          "tags": {
+            "div": 23,
+            "p": 2,
+            "span": 50,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 19,
+          "scrollY": 2160
+        },
+        {
+          "index": 4,
+          "ms": 1055.1999999999825,
+          "tags": {
+            "div": 23,
+            "p": 2,
+            "span": 64,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 48,
+          "scrollY": 2160
+        }
+      ]
+    },
+    {
+      "component": "InsightsMockup",
+      "viewport": "mobile",
+      "samples": [
+        {
+          "index": 0,
+          "ms": 0,
+          "tags": {
+            "div": 6,
+            "p": 2,
+            "span": 5,
+            "h2": 1,
+            "svg": 2,
+            "g": 24,
+            "line": 10,
+            "text": 40,
+            "defs": 6,
+            "clippath": 6,
+            "rect": 38,
+            "path": 30
+          },
+          "svgCount": 2,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 2747
+        },
+        {
+          "index": 1,
+          "ms": 105.39999999999418,
+          "tags": {
+            "div": 6,
+            "p": 2,
+            "span": 5,
+            "h2": 1,
+            "svg": 2,
+            "g": 24,
+            "line": 10,
+            "text": 40,
+            "defs": 6,
+            "clippath": 6,
+            "rect": 38,
+            "path": 30
+          },
+          "svgCount": 2,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 2747
+        },
+        {
+          "index": 2,
+          "ms": 260.30000000001746,
+          "tags": {
+            "div": 6,
+            "p": 2,
+            "span": 5,
+            "h2": 1,
+            "svg": 2,
+            "g": 24,
+            "line": 10,
+            "text": 40,
+            "defs": 6,
+            "clippath": 6,
+            "rect": 38,
+            "path": 30
+          },
+          "svgCount": 2,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 2747
+        },
+        {
+          "index": 3,
+          "ms": 517.7000000000116,
+          "tags": {
+            "div": 6,
+            "p": 2,
+            "span": 5,
+            "h2": 1,
+            "svg": 2,
+            "g": 24,
+            "line": 10,
+            "text": 40,
+            "defs": 6,
+            "clippath": 6,
+            "rect": 38,
+            "path": 30
+          },
+          "svgCount": 2,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 2747
+        },
+        {
+          "index": 4,
+          "ms": 1022.8000000000175,
+          "tags": {
+            "div": 6,
+            "p": 2,
+            "span": 5,
+            "h2": 1,
+            "svg": 2,
+            "g": 24,
+            "line": 10,
+            "text": 40,
+            "defs": 6,
+            "clippath": 6,
+            "rect": 38,
+            "path": 30
+          },
+          "svgCount": 2,
+          "controls": [],
+          "animationCount": 19,
+          "scrollY": 2747
+        }
+      ]
+    },
+    {
+      "component": "Currency",
+      "viewport": "mobile",
+      "samples": [
+        {
+          "index": 0,
+          "ms": 0,
+          "tags": {
+            "div": 23,
+            "p": 2,
+            "span": 36,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 0,
+          "scrollY": 3415
+        },
+        {
+          "index": 1,
+          "ms": 106.90000000002328,
+          "tags": {
+            "div": 25,
+            "p": 2,
+            "span": 41,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 8,
+          "scrollY": 3415
+        },
+        {
+          "index": 2,
+          "ms": 269.70000000001164,
+          "tags": {
+            "div": 25,
+            "p": 2,
+            "span": 41,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 8,
+          "scrollY": 3415
+        },
+        {
+          "index": 3,
+          "ms": 534.7000000000116,
+          "tags": {
+            "div": 25,
+            "p": 2,
+            "span": 39,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 4,
+          "scrollY": 3415
+        },
+        {
+          "index": 4,
+          "ms": 1040.3000000000175,
+          "tags": {
+            "div": 23,
+            "p": 2,
+            "span": 36,
+            "h2": 1
+          },
+          "svgCount": 0,
+          "controls": [],
+          "animationCount": 1,
+          "scrollY": 3415
+        }
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "id": "desktop-fade",
+      "component": "HeroMockup",
+      "viewport": "desktop",
+      "property": "opacity",
+      "from": 0,
+      "to": 1,
+      "duration": 450,
+      "delay": 1110,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.33, 1, 0.68, 1)",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 1,
+        "viewport": "desktop",
+        "sample": 0,
+        "target": "SPAN",
+        "originalName": "hero-fade",
+        "timing": {
+          "delay": 1110,
+          "direction": "normal",
+          "duration": 450,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": 0,
+            "computedOffset": 0,
+            "easing": "cubic-bezier(0.33, 1, 0.68, 1)",
+            "opacity": "0",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "opacity"
+            ]
+          },
+          {
+            "offset": 1,
+            "computedOffset": 1,
+            "easing": "cubic-bezier(0.33, 1, 0.68, 1)",
+            "opacity": "1",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "opacity"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    },
+    {
+      "id": "desktop-rise",
+      "component": "HeroMockup",
+      "viewport": "desktop",
+      "property": "translateY",
+      "from": 6,
+      "to": 0,
+      "duration": 450,
+      "delay": 1190,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 1,
+        "viewport": "desktop",
+        "sample": 0,
+        "target": "SPAN",
+        "originalName": "hero-rise",
+        "timing": {
+          "delay": 1190,
+          "direction": "normal",
+          "duration": 450,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": 0,
+            "computedOffset": 0,
+            "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+            "opacity": "0",
+            "transform": "translateY(6px)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "opacity",
+              "transform"
+            ]
+          },
+          {
+            "offset": 1,
+            "computedOffset": 1,
+            "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+            "opacity": "1",
+            "transform": "none",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "opacity",
+              "transform"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    },
+    {
+      "id": "desktop-press",
+      "component": "Planning",
+      "viewport": "desktop",
+      "property": "scale",
+      "from": 1,
+      "to": 0.97,
+      "duration": 200,
+      "delay": 0,
+      "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "frameEasing": "linear",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 2,
+        "viewport": "desktop",
+        "sample": 1,
+        "target": "BUTTON",
+        "originalName": null,
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 200,
+          "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+          "endDelay": 0,
+          "fill": "backwards",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": 0,
+            "computedOffset": 0,
+            "easing": "linear",
+            "transform": "scale(1)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          },
+          {
+            "offset": 1,
+            "computedOffset": 1,
+            "easing": "linear",
+            "transform": "scale(0.97)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    },
+    {
+      "id": "desktop-panel",
+      "component": "Planning",
+      "viewport": "desktop",
+      "property": "translateY",
+      "from": 4,
+      "to": 0,
+      "duration": 300,
+      "delay": 0,
+      "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "frameEasing": "linear",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 2,
+        "viewport": "desktop",
+        "sample": 2,
+        "target": "DIV",
+        "originalName": null,
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 300,
+          "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+          "endDelay": 0,
+          "fill": "backwards",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": 0,
+            "computedOffset": 0,
+            "easing": "linear",
+            "transform": "translateY(4px)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          },
+          {
+            "offset": 1,
+            "computedOffset": 1,
+            "easing": "linear",
+            "transform": "translateY(0px)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    },
+    {
+      "id": "desktop-member",
+      "component": "MembersMockup",
+      "viewport": "desktop",
+      "property": "scale",
+      "from": 0.85,
+      "to": 1,
+      "duration": 400,
+      "delay": 0,
+      "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "frameEasing": "linear",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 3,
+        "viewport": "desktop",
+        "sample": 3,
+        "target": "DIV",
+        "originalName": null,
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 400,
+          "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+          "endDelay": 0,
+          "fill": "backwards",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": 0,
+            "computedOffset": 0,
+            "easing": "linear",
+            "transform": "scale(0.85)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          },
+          {
+            "offset": 1,
+            "computedOffset": 1,
+            "easing": "linear",
+            "transform": "scale(1)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    },
+    {
+      "id": "desktop-project",
+      "component": "ProjectMockup",
+      "viewport": "desktop",
+      "property": "translateY",
+      "from": 6,
+      "to": 0,
+      "duration": 600,
+      "delay": 0,
+      "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "frameEasing": "linear",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 4,
+        "viewport": "desktop",
+        "sample": 1,
+        "target": "DIV",
+        "originalName": null,
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 600,
+          "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+          "endDelay": 0,
+          "fill": "backwards",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": 0,
+            "computedOffset": 0,
+            "easing": "linear",
+            "transform": "translateY(6px)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          },
+          {
+            "offset": 1,
+            "computedOffset": 1,
+            "easing": "linear",
+            "transform": "translateY(0px)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    },
+    {
+      "id": "desktop-bar",
+      "component": "InsightsMockup",
+      "viewport": "desktop",
+      "property": "scaleX",
+      "from": 0,
+      "to": 1,
+      "duration": 1400,
+      "delay": 440,
+      "easing": "cubic-bezier(0.37, 0, 0.63, 1)",
+      "frameEasing": "linear",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 5,
+        "viewport": "desktop",
+        "sample": 4,
+        "target": "rect",
+        "originalName": null,
+        "timing": {
+          "delay": 440,
+          "direction": "normal",
+          "duration": 1400,
+          "easing": "cubic-bezier(0.37, 0, 0.63, 1)",
+          "endDelay": 0,
+          "fill": "backwards",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": 0,
+            "computedOffset": 0,
+            "easing": "linear",
+            "transform": "scaleX(0)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          },
+          {
+            "offset": 1,
+            "computedOffset": 1,
+            "easing": "linear",
+            "transform": "scaleX(1)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    },
+    {
+      "id": "desktop-currency",
+      "component": "Currency",
+      "viewport": "desktop",
+      "property": "opacity",
+      "from": 0,
+      "to": 1,
+      "duration": 146.25,
+      "delay": 0,
+      "easing": "linear",
+      "frameEasing": "linear",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 6,
+        "viewport": "desktop",
+        "sample": 1,
+        "target": "SPAN",
+        "originalName": null,
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 146.25,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": null,
+            "computedOffset": 0,
+            "easing": "linear",
+            "opacity": "0",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "opacity"
+            ]
+          },
+          {
+            "offset": null,
+            "computedOffset": 1,
+            "easing": "linear",
+            "opacity": "1",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "opacity"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    },
+    {
+      "id": "mobile-fade",
+      "component": "HeroMockup",
+      "viewport": "mobile",
+      "property": "opacity",
+      "from": 0,
+      "to": 1,
+      "duration": 450,
+      "delay": 1110,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.33, 1, 0.68, 1)",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 1,
+        "viewport": "mobile",
+        "sample": 0,
+        "target": "SPAN",
+        "originalName": "hero-fade",
+        "timing": {
+          "delay": 1110,
+          "direction": "normal",
+          "duration": 450,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": 0,
+            "computedOffset": 0,
+            "easing": "cubic-bezier(0.33, 1, 0.68, 1)",
+            "opacity": "0",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "opacity"
+            ]
+          },
+          {
+            "offset": 1,
+            "computedOffset": 1,
+            "easing": "cubic-bezier(0.33, 1, 0.68, 1)",
+            "opacity": "1",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "opacity"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    },
+    {
+      "id": "mobile-rise",
+      "component": "HeroMockup",
+      "viewport": "mobile",
+      "property": "translateY",
+      "from": 6,
+      "to": 0,
+      "duration": 450,
+      "delay": 1190,
+      "easing": "linear",
+      "frameEasing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 1,
+        "viewport": "mobile",
+        "sample": 0,
+        "target": "SPAN",
+        "originalName": "hero-rise",
+        "timing": {
+          "delay": 1190,
+          "direction": "normal",
+          "duration": 450,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": 0,
+            "computedOffset": 0,
+            "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+            "opacity": "0",
+            "transform": "translateY(6px)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "opacity",
+              "transform"
+            ]
+          },
+          {
+            "offset": 1,
+            "computedOffset": 1,
+            "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+            "opacity": "1",
+            "transform": "none",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "opacity",
+              "transform"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    },
+    {
+      "id": "mobile-press",
+      "component": "Planning",
+      "viewport": "mobile",
+      "property": "scale",
+      "from": 1,
+      "to": 0.97,
+      "duration": 200,
+      "delay": 0,
+      "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "frameEasing": "linear",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 2,
+        "viewport": "mobile",
+        "sample": 1,
+        "target": "BUTTON",
+        "originalName": null,
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 200,
+          "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+          "endDelay": 0,
+          "fill": "backwards",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": 0,
+            "computedOffset": 0,
+            "easing": "linear",
+            "transform": "scale(1)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          },
+          {
+            "offset": 1,
+            "computedOffset": 1,
+            "easing": "linear",
+            "transform": "scale(0.97)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    },
+    {
+      "id": "mobile-panel",
+      "component": "Planning",
+      "viewport": "mobile",
+      "property": "translateY",
+      "from": 4,
+      "to": 0,
+      "duration": 300,
+      "delay": 0,
+      "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "frameEasing": "linear",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 2,
+        "viewport": "mobile",
+        "sample": 2,
+        "target": "DIV",
+        "originalName": null,
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 300,
+          "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+          "endDelay": 0,
+          "fill": "backwards",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": 0,
+            "computedOffset": 0,
+            "easing": "linear",
+            "transform": "translateY(4px)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          },
+          {
+            "offset": 1,
+            "computedOffset": 1,
+            "easing": "linear",
+            "transform": "translateY(0px)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    },
+    {
+      "id": "mobile-member",
+      "component": "MembersMockup",
+      "viewport": "mobile",
+      "property": "scale",
+      "from": 0.85,
+      "to": 1,
+      "duration": 400,
+      "delay": 0,
+      "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "frameEasing": "linear",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 3,
+        "viewport": "mobile",
+        "sample": 3,
+        "target": "DIV",
+        "originalName": null,
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 400,
+          "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+          "endDelay": 0,
+          "fill": "backwards",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": 0,
+            "computedOffset": 0,
+            "easing": "linear",
+            "transform": "scale(0.85)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          },
+          {
+            "offset": 1,
+            "computedOffset": 1,
+            "easing": "linear",
+            "transform": "scale(1)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    },
+    {
+      "id": "mobile-project",
+      "component": "ProjectMockup",
+      "viewport": "mobile",
+      "property": "translateY",
+      "from": 6,
+      "to": 0,
+      "duration": 600,
+      "delay": 0,
+      "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "frameEasing": "linear",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 4,
+        "viewport": "mobile",
+        "sample": 1,
+        "target": "DIV",
+        "originalName": null,
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 600,
+          "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+          "endDelay": 0,
+          "fill": "backwards",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": 0,
+            "computedOffset": 0,
+            "easing": "linear",
+            "transform": "translateY(6px)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          },
+          {
+            "offset": 1,
+            "computedOffset": 1,
+            "easing": "linear",
+            "transform": "translateY(0px)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    },
+    {
+      "id": "mobile-bar",
+      "component": "InsightsMockup",
+      "viewport": "mobile",
+      "property": "scaleX",
+      "from": 0,
+      "to": 1,
+      "duration": 1400,
+      "delay": 440,
+      "easing": "cubic-bezier(0.37, 0, 0.63, 1)",
+      "frameEasing": "linear",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 5,
+        "viewport": "mobile",
+        "sample": 4,
+        "target": "rect",
+        "originalName": null,
+        "timing": {
+          "delay": 440,
+          "direction": "normal",
+          "duration": 1400,
+          "easing": "cubic-bezier(0.37, 0, 0.63, 1)",
+          "endDelay": 0,
+          "fill": "backwards",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": 0,
+            "computedOffset": 0,
+            "easing": "linear",
+            "transform": "scaleX(0)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          },
+          {
+            "offset": 1,
+            "computedOffset": 1,
+            "easing": "linear",
+            "transform": "scaleX(1)",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "transform"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    },
+    {
+      "id": "mobile-currency",
+      "component": "Currency",
+      "viewport": "mobile",
+      "property": "opacity",
+      "from": 0,
+      "to": 1,
+      "duration": 146.25,
+      "delay": 0,
+      "easing": "linear",
+      "frameEasing": "linear",
+      "source": {
+        "path": "evidence/v34/motion-oracle.json",
+        "section": 6,
+        "viewport": "mobile",
+        "sample": 1,
+        "target": "SPAN",
+        "originalName": null,
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 146.25,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        "keyframes": [
+          {
+            "offset": null,
+            "computedOffset": 0,
+            "easing": "linear",
+            "opacity": "0",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "opacity"
+            ]
+          },
+          {
+            "offset": null,
+            "computedOffset": 1,
+            "easing": "linear",
+            "opacity": "1",
+            "properties": [
+              "composite",
+              "computedOffset",
+              "easing",
+              "offset",
+              "opacity"
+            ]
+          }
+        ]
+      },
+      "status": "OBSERVED_TRACK_PARAMETERS_LAB_REPLAY"
+    }
+  ],
+  "limitations": "State checkpoints replay observed structure only; transition times are sample times, not event onset. Selected complete two-keyframe numeric tracks; other properties, spring paths, target identity, trigger thresholds and full original state machines HOLD."
+}
