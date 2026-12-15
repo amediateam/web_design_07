@@ -1,0 +1,1153 @@
+{
+  "summary": {
+    "routes": 3,
+    "route200": 3,
+    "js": 10,
+    "matchingBaseline": 10,
+    "parseDiagnostics": 0,
+    "astNodes": 404481,
+    "factoryGroups": 136,
+    "distinctIds": 139,
+    "aliasGroups": 3,
+    "callCandidates": 406,
+    "knownTargetCalls": 326,
+    "flightImportRows": 48,
+    "flightImportsMatched": 18,
+    "css": 1,
+    "runtimeDescriptorCandidates": 8,
+    "errors": 0,
+    "chunkCapReached": false
+  },
+  "profiles": [
+    {
+      "route": "/",
+      "status": 200,
+      "bytes": 142371,
+      "sha256": "07af05d09b0ed879f3ef13a82f0ba3979234385b8b3ebf3400d4e2394d59d579",
+      "baselineMatch": true,
+      "tags": {
+        "html": 1,
+        "head": 1,
+        "meta": 31,
+        "link": 11,
+        "script": 29,
+        "title": 1,
+        "body": 1,
+        "div": 200,
+        "header": 1,
+        "a": 18,
+        "svg": 29,
+        "path": 60,
+        "rect": 42,
+        "nav": 3,
+        "span": 174,
+        "button": 8,
+        "dialog": 1,
+        "ul": 6,
+        "li": 20,
+        "main": 1,
+        "section": 9,
+        "h1": 1,
+        "p": 18,
+        "h2": 7,
+        "g": 24,
+        "line": 10,
+        "text": 40,
+        "defs": 6,
+        "clipPath": 6,
+        "h3": 4,
+        "fieldset": 1,
+        "legend": 1,
+        "label": 3,
+        "input": 3,
+        "footer": 1
+      },
+      "flightPushes": {
+        "0": 1,
+        "1": 16
+      },
+      "flightRows": {
+        "model": 34,
+        "I": 22,
+        "E": 1
+      },
+      "flightBytes": 24865,
+      "inlineScripts": 19,
+      "flightParseErrors": 0,
+      "chunks": [
+        "/_next/static/chunks/3wp50aj-9xjqy.css",
+        "/_next/static/chunks/03i8bpw8vb9dy.js",
+        "/_next/static/chunks/0e1_gy_o4m7w-.js",
+        "/_next/static/chunks/2doj_jeqpyfie.js",
+        "/_next/static/chunks/3rcrz4cm4lfu4.js",
+        "/_next/static/chunks/turbopack-27u243h3tbor7.js",
+        "/_next/static/chunks/0sait0cq01hol.js",
+        "/_next/static/chunks/13f-ax_x8dsoq.js",
+        "/_next/static/chunks/3r3-bzxz2dvsr.js",
+        "/_next/static/chunks/06-d_ytieh385.js",
+        "/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ],
+      "headingCount": 12,
+      "linkCount": 18,
+      "uniqueClasses": 411,
+      "ids": [
+        "features",
+        "_R_mmkdbqlb_",
+        "_R_16mkdbqlb_",
+        "_R_1mmkdbqlb_",
+        "_R_mqkdbqlb_",
+        "_R_16qkdbqlb_",
+        "_R_1mqkdbqlb_",
+        "pricing",
+        "footer-social",
+        "footer-legal",
+        "_R_"
+      ]
+    },
+    {
+      "route": "/privacy",
+      "status": 200,
+      "bytes": 126439,
+      "sha256": "04be85016f37883cadcba7619104f15df5b850f7aaf8623080c006ec411aabd0",
+      "baselineMatch": false,
+      "tags": {
+        "html": 1,
+        "head": 1,
+        "meta": 31,
+        "link": 11,
+        "script": 43,
+        "title": 1,
+        "body": 1,
+        "div": 40,
+        "header": 1,
+        "a": 42,
+        "svg": 3,
+        "path": 5,
+        "rect": 3,
+        "nav": 3,
+        "span": 25,
+        "button": 3,
+        "dialog": 1,
+        "ul": 15,
+        "li": 71,
+        "main": 1,
+        "article": 1,
+        "h1": 1,
+        "p": 70,
+        "strong": 34,
+        "h2": 15,
+        "ol": 1,
+        "h3": 23,
+        "code": 11,
+        "h4": 3,
+        "br": 5,
+        "footer": 1
+      },
+      "flightPushes": {
+        "0": 1,
+        "1": 30
+      },
+      "flightRows": {
+        "model": 125,
+        "I": 13,
+        "X": 1,
+        "E": 1,
+        "C": 1
+      },
+      "flightBytes": 60963,
+      "inlineScripts": 33,
+      "flightParseErrors": 0,
+      "chunks": [
+        "/_next/static/chunks/3wp50aj-9xjqy.css",
+        "/_next/static/chunks/03i8bpw8vb9dy.js",
+        "/_next/static/chunks/0e1_gy_o4m7w-.js",
+        "/_next/static/chunks/2doj_jeqpyfie.js",
+        "/_next/static/chunks/3rcrz4cm4lfu4.js",
+        "/_next/static/chunks/turbopack-27u243h3tbor7.js",
+        "/_next/static/chunks/0sait0cq01hol.js",
+        "/_next/static/chunks/13f-ax_x8dsoq.js",
+        "/_next/static/chunks/3r3-bzxz2dvsr.js",
+        "/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ],
+      "headingCount": 42,
+      "linkCount": 42,
+      "uniqueClasses": 174,
+      "ids": [
+        "who-we-are",
+        "what-we-collect",
+        "how-we-collect",
+        "other-people",
+        "why-we-process",
+        "sharing",
+        "international",
+        "retention",
+        "cookies",
+        "security",
+        "rights",
+        "children",
+        "changes",
+        "contact",
+        "footer-social",
+        "footer-legal",
+        "_R_"
+      ]
+    },
+    {
+      "route": "/terms",
+      "status": 200,
+      "bytes": 133247,
+      "sha256": "50629a41991250fe4091796b6ae9c155627e04bd52aaa7272a1d065ccc0ab66f",
+      "baselineMatch": false,
+      "tags": {
+        "html": 1,
+        "head": 1,
+        "meta": 31,
+        "link": 11,
+        "script": 41,
+        "title": 1,
+        "body": 1,
+        "div": 25,
+        "header": 1,
+        "a": 50,
+        "svg": 3,
+        "path": 5,
+        "rect": 3,
+        "nav": 3,
+        "span": 14,
+        "button": 3,
+        "dialog": 1,
+        "ul": 7,
+        "li": 64,
+        "main": 1,
+        "article": 1,
+        "h1": 1,
+        "p": 60,
+        "strong": 2,
+        "h2": 25,
+        "ol": 1,
+        "h3": 14,
+        "br": 2,
+        "footer": 1
+      },
+      "flightPushes": {
+        "0": 1,
+        "1": 28
+      },
+      "flightRows": {
+        "model": 133,
+        "I": 13,
+        "X": 1,
+        "E": 1,
+        "C": 1,
+        "T": 4
+      },
+      "flightBytes": 63727,
+      "inlineScripts": 31,
+      "flightParseErrors": 0,
+      "chunks": [
+        "/_next/static/chunks/3wp50aj-9xjqy.css",
+        "/_next/static/chunks/03i8bpw8vb9dy.js",
+        "/_next/static/chunks/0e1_gy_o4m7w-.js",
+        "/_next/static/chunks/2doj_jeqpyfie.js",
+        "/_next/static/chunks/3rcrz4cm4lfu4.js",
+        "/_next/static/chunks/turbopack-27u243h3tbor7.js",
+        "/_next/static/chunks/0sait0cq01hol.js",
+        "/_next/static/chunks/13f-ax_x8dsoq.js",
+        "/_next/static/chunks/3r3-bzxz2dvsr.js",
+        "/_next/static/chunks/0cz1d0mv5g_q7.js"
+      ],
+      "headingCount": 40,
+      "linkCount": 50,
+      "uniqueClasses": 169,
+      "ids": [
+        "services",
+        "ip",
+        "userreps",
+        "userreg",
+        "purchases",
+        "subscriptions",
+        "prohibited",
+        "thirdparty",
+        "sitemanage",
+        "privacy",
+        "copyrights",
+        "terms",
+        "modifications",
+        "law",
+        "disputes",
+        "corrections",
+        "disclaimer",
+        "liability",
+        "indemnification",
+        "userdata",
+        "electronic",
+        "misc",
+        "contact",
+        "footer-social",
+        "footer-legal",
+        "_R_"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "url": "https://kontu.io/_next/static/chunks/03i8bpw8vb9dy.js",
+      "status": 200,
+      "bytes": 28682,
+      "sha256": "fa3788b3c0ef1a88c7f62fac187e0e9b6b59c46a49298ac361781e0807e63a3f",
+      "baselineMatch": true,
+      "astNodes": 8895,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 0,
+          "slots": 4
+        }
+      ],
+      "signals": {
+        "useCallback": 1,
+        "useContext": 1,
+        "useEffect": 1,
+        "useId": 1,
+        "useImperativeHandle": 1,
+        "useLayoutEffect": 1,
+        "useMemo": 1,
+        "useReducer": 1,
+        "useRef": 1,
+        "useState": 1,
+        "useSyncExternalStore": 1,
+        "useTransition": 1,
+        "setTimeout": 2,
+        "clearTimeout": 2
+      },
+      "ids": [
+        "82157"
+      ]
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/0e1_gy_o4m7w-.js",
+      "status": 200,
+      "bytes": 181310,
+      "sha256": "b74c94c1116e8cc0af6155b3b28b70a2ff0027315b95d22c8ec1735dfa035b15",
+      "baselineMatch": true,
+      "astNodes": 63057,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 19,
+          "slots": 197
+        }
+      ],
+      "signals": {
+        "addEventListener": 4,
+        "setTimeout": 4,
+        "clearTimeout": 3,
+        "fetch": 1,
+        "useState": 1
+      },
+      "ids": [
+        "87165",
+        "18647",
+        "7242",
+        "60330",
+        "35698",
+        "13841",
+        "1639",
+        "20029",
+        "29175",
+        "71354",
+        "25793",
+        "50609",
+        "84378",
+        "91817",
+        "74191",
+        "22547",
+        "16736",
+        "90194",
+        "90986",
+        "94866",
+        "27794",
+        "69170",
+        "8560",
+        "88367",
+        "40962",
+        "53257",
+        "76290",
+        "60288",
+        "10098",
+        "96973",
+        "64917",
+        "14356",
+        "64319",
+        "44637",
+        "83320",
+        "44876",
+        "46972",
+        "43146",
+        "44472",
+        "36864",
+        "94041",
+        "33488",
+        "71678",
+        "22532",
+        "17011",
+        "76481",
+        "58721",
+        "40858",
+        "35696",
+        "71887",
+        "52128",
+        "92078",
+        "46856",
+        "50260",
+        "21051",
+        "22342",
+        "49283",
+        "75752",
+        "31654",
+        "31007",
+        "4650",
+        "65139",
+        "58459",
+        "41867",
+        "10255",
+        "49254",
+        "11102",
+        "26223",
+        "90068",
+        "73329",
+        "82845",
+        "79419",
+        "20550",
+        "6603",
+        "3106",
+        "72240",
+        "57476",
+        "40351",
+        "57438",
+        "16433",
+        "95585",
+        "41225",
+        "75890",
+        "4990",
+        "80280",
+        "39954",
+        "91905",
+        "70913",
+        "71569",
+        "66609",
+        "79628",
+        "48308",
+        "35081",
+        "20734",
+        "7427",
+        "16108",
+        "10546",
+        "78753"
+      ]
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/2doj_jeqpyfie.js",
+      "status": 200,
+      "bytes": 390248,
+      "sha256": "845c27263eac08055129ea4ebe899bc7fa801e1a04a79d2076f3e9182d7b04bf",
+      "baselineMatch": true,
+      "astNodes": 145674,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 0,
+          "slots": 3
+        }
+      ],
+      "signals": {
+        "setTimeout": 22,
+        "clearTimeout": 25,
+        "removeEventListener": 29,
+        "createElement": 5,
+        "addEventListener": 4,
+        "getComputedStyle": 4,
+        "getContext": 1
+      },
+      "ids": [
+        "81281"
+      ]
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/3rcrz4cm4lfu4.js",
+      "status": 200,
+      "bytes": 228591,
+      "sha256": "65f783a7d12df8e12e7b528631e7767377e55c0a88a93a53dcf69cdaaa592213",
+      "baselineMatch": true,
+      "astNodes": 94838,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 0,
+          "slots": 4
+        }
+      ],
+      "signals": {
+        "createElement": 25,
+        "setTimeout": 10,
+        "addEventListener": 30,
+        "removeEventListener": 15,
+        "useState": 2,
+        "animate": 4,
+        "matchMedia": 1,
+        "clearTimeout": 2,
+        "getBoundingClientRect": 4,
+        "getComputedStyle": 5,
+        "scrollTo": 1
+      },
+      "ids": [
+        "57261"
+      ]
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/turbopack-27u243h3tbor7.js",
+      "status": 200,
+      "bytes": 11776,
+      "sha256": "f80041a02fb0d6f7d3006642eadbb231c5a7120f90662c17b6ac84aeb6413c9a",
+      "baselineMatch": true,
+      "astNodes": 5015,
+      "parseDiagnostics": 0,
+      "registrations": [],
+      "signals": {
+        "setTimeout": 1,
+        "createElement": 2,
+        "addEventListener": 1
+      },
+      "ids": []
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/0sait0cq01hol.js",
+      "status": 200,
+      "bytes": 4710,
+      "sha256": "9133cce39ece803d929a22b56d9a4a2116345d48f132a0396832f084854e800c",
+      "baselineMatch": true,
+      "astNodes": 897,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 19,
+          "slots": 10
+        }
+      ],
+      "signals": {
+        "matchMedia": 2,
+        "addEventListener": 1,
+        "removeEventListener": 1
+      },
+      "ids": [
+        "43328",
+        "21883",
+        "25387",
+        "83755",
+        "73103"
+      ]
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/13f-ax_x8dsoq.js",
+      "status": 200,
+      "bytes": 24903,
+      "sha256": "765dffd7c0119e8e001be661730d6d58767f6346a4c209b43fad830691c54183",
+      "baselineMatch": true,
+      "astNodes": 7581,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 0,
+          "slots": 6
+        }
+      ],
+      "signals": {
+        "useContext": 1,
+        "useCallback": 1,
+        "setTimeout": 3,
+        "clearTimeout": 2,
+        "createElement": 3,
+        "addEventListener": 7,
+        "matchMedia": 3,
+        "getComputedStyle": 1,
+        "removeEventListener": 3
+      },
+      "ids": [
+        "99326",
+        "6806"
+      ]
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/3r3-bzxz2dvsr.js",
+      "status": 200,
+      "bytes": 13761,
+      "sha256": "2261f560922f5d197feb5257be691a0ca2f0908e7b0dfda15ae9f43289062bfe",
+      "baselineMatch": true,
+      "astNodes": 4561,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 19,
+          "slots": 31
+        }
+      ],
+      "signals": {
+        "useRef": 1,
+        "getComputedStyle": 1
+      },
+      "ids": [
+        "66771",
+        "51732",
+        "71935",
+        "14833",
+        "91600",
+        "57307",
+        "40862",
+        "18100",
+        "80264",
+        "6045",
+        "43775",
+        "20162",
+        "28113",
+        "67308",
+        "26071"
+      ]
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/06-d_ytieh385.js",
+      "status": 200,
+      "bytes": 76107,
+      "sha256": "6a3867a2602489815b92568bf6e5610f048ae05b191ef1e43255a3d8b0a87506",
+      "baselineMatch": true,
+      "astNodes": 25855,
+      "parseDiagnostics": 0,
+      "registrations": [
+        {
+          "offset": 19,
+          "slots": 31
+        }
+      ],
+      "signals": {
+        "createElement": 18,
+        "getComputedStyle": 5,
+        "getBoundingClientRect": 4,
+        "animate": 15,
+        "matchMedia": 1,
+        "removeEventListener": 1,
+        "addEventListener": 2,
+        "getContext": 1,
+        "setTimeout": 14,
+        "clearTimeout": 12,
+        "useRef": 3,
+        "useState": 2,
+        "useEffect": 2,
+        "useCallback": 1
+      },
+      "ids": [
+        "51752",
+        "94546",
+        "83879",
+        "24907",
+        "70163",
+        "66768",
+        "6511",
+        "44740",
+        "38325",
+        "25171",
+        "87182",
+        "37985",
+        "36874",
+        "67810",
+        "30509",
+        "60929"
+      ]
+    },
+    {
+      "url": "https://kontu.io/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "status": 200,
+      "bytes": 112594,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "baselineMatch": true,
+      "astNodes": 48108,
+      "parseDiagnostics": 0,
+      "registrations": [],
+      "signals": {
+        "createElement": 1,
+        "addEventListener": 2,
+        "setTimeout": 1,
+        "removeEventListener": 1
+      },
+      "ids": []
+    }
+  ],
+  "flightImports": [
+    {
+      "route": "/",
+      "row": "4",
+      "id": "595",
+      "chunkPaths": [],
+      "exportName": "ThemeSync",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/",
+      "row": "6",
+      "id": "53018",
+      "chunkPaths": [],
+      "exportName": "$5",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/",
+      "row": "7",
+      "id": "46014",
+      "chunkPaths": [],
+      "exportName": "Header",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/",
+      "row": "9",
+      "id": "18100",
+      "chunkPaths": [],
+      "exportName": "default",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/",
+      "row": "a",
+      "id": "80264",
+      "chunkPaths": [],
+      "exportName": "default",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/",
+      "row": "14",
+      "id": "6695",
+      "chunkPaths": [],
+      "exportName": "default",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/",
+      "row": "17",
+      "id": "8267",
+      "chunkPaths": [],
+      "exportName": "$16",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/",
+      "row": "18",
+      "id": "19081",
+      "chunkPaths": [],
+      "exportName": "CookieNotice",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/",
+      "row": "19",
+      "id": "37272",
+      "chunkPaths": [],
+      "exportName": "XPixel",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/",
+      "row": "1b",
+      "id": "83879",
+      "chunkPaths": [],
+      "exportName": "CtaLink",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/",
+      "row": "1c",
+      "id": "6511",
+      "chunkPaths": [],
+      "exportName": "HeroMockup",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/",
+      "row": "1e",
+      "id": "66768",
+      "chunkPaths": [],
+      "exportName": "$1d",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/",
+      "row": "1f",
+      "id": "38325",
+      "chunkPaths": [],
+      "exportName": "MembersMockup",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/",
+      "row": "2a",
+      "id": "36190",
+      "chunkPaths": [],
+      "exportName": "$29",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/",
+      "row": "2d",
+      "id": "36190",
+      "chunkPaths": [],
+      "exportName": "$2c",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/",
+      "row": "30",
+      "id": "36874",
+      "chunkPaths": [],
+      "exportName": "ProjectMockup",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/",
+      "row": "31",
+      "id": "44740",
+      "chunkPaths": [],
+      "exportName": "InsightsMockup",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/",
+      "row": "33",
+      "id": "37985",
+      "chunkPaths": [],
+      "exportName": "$32",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/",
+      "row": "34",
+      "id": "24907",
+      "chunkPaths": [],
+      "exportName": "Faq",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/",
+      "row": "35",
+      "id": "70163",
+      "chunkPaths": [],
+      "exportName": "Pricing",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/",
+      "row": "36",
+      "id": "36190",
+      "chunkPaths": [],
+      "exportName": "OutletBoundary",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/",
+      "row": "38",
+      "id": "67308",
+      "chunkPaths": [],
+      "exportName": "IconMark",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/privacy",
+      "row": "4",
+      "id": "595",
+      "chunkPaths": [],
+      "exportName": "ThemeSync",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/privacy",
+      "row": "6",
+      "id": "53018",
+      "chunkPaths": [],
+      "exportName": "$5",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/privacy",
+      "row": "7",
+      "id": "46014",
+      "chunkPaths": [],
+      "exportName": "Header",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/privacy",
+      "row": "9",
+      "id": "18100",
+      "chunkPaths": [],
+      "exportName": "default",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/privacy",
+      "row": "a",
+      "id": "80264",
+      "chunkPaths": [],
+      "exportName": "default",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/privacy",
+      "row": "17",
+      "id": "6695",
+      "chunkPaths": [],
+      "exportName": "default",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/privacy",
+      "row": "1a",
+      "id": "8267",
+      "chunkPaths": [],
+      "exportName": "$19",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/privacy",
+      "row": "1b",
+      "id": "19081",
+      "chunkPaths": [],
+      "exportName": "CookieNotice",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/privacy",
+      "row": "1c",
+      "id": "37272",
+      "chunkPaths": [],
+      "exportName": "XPixel",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/privacy",
+      "row": "83",
+      "id": "36190",
+      "chunkPaths": [],
+      "exportName": "$82",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/privacy",
+      "row": "86",
+      "id": "36190",
+      "chunkPaths": [],
+      "exportName": "$85",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/privacy",
+      "row": "89",
+      "id": "36190",
+      "chunkPaths": [],
+      "exportName": "OutletBoundary",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/privacy",
+      "row": "8b",
+      "id": "67308",
+      "chunkPaths": [],
+      "exportName": "IconMark",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/terms",
+      "row": "4",
+      "id": "595",
+      "chunkPaths": [],
+      "exportName": "ThemeSync",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/terms",
+      "row": "6",
+      "id": "53018",
+      "chunkPaths": [],
+      "exportName": "$5",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/terms",
+      "row": "7",
+      "id": "46014",
+      "chunkPaths": [],
+      "exportName": "Header",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/terms",
+      "row": "9",
+      "id": "18100",
+      "chunkPaths": [],
+      "exportName": "default",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/terms",
+      "row": "a",
+      "id": "80264",
+      "chunkPaths": [],
+      "exportName": "default",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    },
+    {
+      "route": "/terms",
+      "row": "17",
+      "id": "6695",
+      "chunkPaths": [],
+      "exportName": "default",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/terms",
+      "row": "1a",
+      "id": "8267",
+      "chunkPaths": [],
+      "exportName": "$19",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/terms",
+      "row": "1b",
+      "id": "19081",
+      "chunkPaths": [],
+      "exportName": "CookieNotice",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/terms",
+      "row": "1c",
+      "id": "37272",
+      "chunkPaths": [],
+      "exportName": "XPixel",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/terms",
+      "row": "8e",
+      "id": "36190",
+      "chunkPaths": [],
+      "exportName": "$8d",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/terms",
+      "row": "91",
+      "id": "36190",
+      "chunkPaths": [],
+      "exportName": "$90",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/terms",
+      "row": "99",
+      "id": "36190",
+      "chunkPaths": [],
+      "exportName": "OutletBoundary",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": false
+    },
+    {
+      "route": "/terms",
+      "row": "9b",
+      "id": "67308",
+      "chunkPaths": [],
+      "exportName": "IconMark",
+      "status": "SERIALIZED_IMPORT_RECORD",
+      "moduleObserved": true
+    }
+  ],
+  "css": [
+    {
+      "url": "https://kontu.io/_next/static/chunks/3wp50aj-9xjqy.css",
+      "status": 200,
+      "bytes": 59138,
+      "sha256": "af0460fd21ec69888c90bcac318d26a9ed0cddc0b4c757da41c040b1afee5348",
+      "keyframes": [
+        "hero-block-in",
+        "hero-fade",
+        "hero-rise",
+        "mockup-slot-in",
+        "mockup-slot-out",
+        "mockup-row-edit-tint",
+        "mockup-attribution-chip",
+        "mockup-amount-emphasize",
+        "cookie-notice-in",
+        "page-end-colour",
+        "menu-sheet-reveal",
+        "menu-sheet-hold",
+        "menu-sheet-hide",
+        "menu-sheet-unhold",
+        "menu-fade-in",
+        "menu-fade-out",
+        "menu-lines-cross",
+        "menu-lines-uncross",
+        "menu-toggle-release"
+      ],
+      "mediaQueries": 13,
+      "fontFaces": 10,
+      "animationDeclarations": 23,
+      "transitionDeclarations": 24,
+      "reducedMotion": true,
+      "customPropertyCount": 153
+    }
+  ],
+  "errors": []
+}

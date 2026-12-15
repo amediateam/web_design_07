@@ -1,10 +1,11 @@
-name: Recovery V2 audit and architecture CI
+name: Recovery V2.1 acceptance
 on:
   push:
     branches: [recovery/production-audit]
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   deep-audit:
     runs-on: ubuntu-latest
@@ -14,25 +15,30 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install --no-audit --no-fund
-      - run: npm install --no-save --package-lock=false parse5@7.3.0
-      - run: node scripts/audit-deep-v2.mjs
-      - uses: actions/upload-artifact@v4
-        if: always()
+      - uses: actions/download-artifact@v4
         with:
           name: deep-v2-metadata
+          run-id: 49483412634
+          github-token: ${{ github.token }}
+          path: evidence/v2-original
+      - run: npm install --no-audit --no-fund
+      - run: node scripts/classify-v21.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v21-evidence
           path: |
-            evidence/deep-v2.json
-            evidence/deep-v2-modules.csv
-          if-no-files-found: warn
+            evidence/v2-original/
+            evidence/v21/
   vite-control:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: git diff --exit-code 6ef1d56ab9b58eeb31c4651ad7b979dbffb731e3 HEAD -- src tests package.json tsconfig.json vite.config.ts index.html
       - run: npm install --no-audit --no-fund
       - run: npm run typecheck
       - run: npm test
@@ -45,32 +51,26 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Initialize official CLI scaffold
+      - name: Record official CLI version
         run: |
-          cd "$RUNNER_TEMP"
-          npx --yes create-next-app@latest kontu-next --typescript --eslint --no-tailwind --app --src-dir --use-npm --import-alias "@/*" --skip-install --disable-git --yes
-          cd kontu-next
-          node -e 'console.log("CNA_MANIFEST "+JSON.stringify(require("./package.json")))'
-          node -e 'const fs=require("fs");console.log("CNA_CONFIG "+JSON.stringify(Object.fromEntries(["tsconfig.json","eslint.config.mjs","next.config.ts",".gitignore"].filter(x=>fs.existsSync(x)).map(x=>[x,fs.readFileSync(x,"utf8")]))))'
-      - name: Overlay recovery source and install
+          mkdir -p evidence/cna-v21
+          npx --yes create-next-app@latest --version | tee evidence/cna-v21/create-next-app-version.txt
+      - name: Install checked-in app
+        working-directory: apps/kontu-next
         run: |
-          cd "$RUNNER_TEMP/kontu-next"
-          rm -rf src
-          cp -R "$GITHUB_WORKSPACE/apps/kontu-next/src" ./src
-          cp "$GITHUB_WORKSPACE/apps/kontu-next/next.config.ts" ./next.config.ts
-          npm install --no-audit --no-fund
-          node -e 'console.log("CNA_RESOLVED "+JSON.stringify(Object.fromEntries(["next","react","react-dom","typescript","eslint","eslint-config-next","@types/node","@types/react","@types/react-dom"].map(x=>[x,require(x+"/package.json").version]))))'
-          mkdir -p "$GITHUB_WORKSPACE/evidence/cna"
-          cp package.json package-lock.json tsconfig.json eslint.config.mjs next.config.ts "$GITHUB_WORKSPACE/evidence/cna/"
-      - name: Lint and build Next.js
+          if test -f package-lock.json; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
+      - run: node scripts/verify-v21.mjs | tee evidence/cna-v21/resolved.txt
+      - name: Capture package lock
+        run: cp apps/kontu-next/package-lock.json evidence/cna-v21/
+      - name: Lint and build
+        working-directory: apps/kontu-next
         run: |
-          cd "$RUNNER_TEMP/kontu-next"
-          npx eslint .
+          npm run lint
           npm run build
-          npx tsc --noEmit
-      - name: Local HTTP smoke (no deploy)
+          npm run typecheck
+      - name: HTTP smoke
+        working-directory: apps/kontu-next
         run: |
-          cd "$RUNNER_TEMP/kontu-next"
           npm run start -- --hostname 127.0.0.1 --port 3100 > "$RUNNER_TEMP/next-server.log" 2>&1 &
           pid=$!
           trap 'kill "$pid" 2>/dev/null || true' EXIT
@@ -82,6 +82,38 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: cna-generated-manifests
-          path: evidence/cna/
-          if-no-files-found: warn
+          name: v21-cna
+          path: evidence/cna-v21/
+  preserve-evidence:
+    needs: [deep-audit, vite-control, next-app]
+    if: github.ref == 'refs/heads/recovery/production-audit'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: recovery/production-audit
+      - uses: actions/download-artifact@v4
+        with:
+          name: v21-evidence
+          path: evidence
+      - uses: actions/download-artifact@v4
+        with:
+          name: v21-cna
+          path: evidence/cna-v21
+      - name: Commit verified evidence only
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test -f evidence/v2-original/deep-v2.json
+          test -f evidence/v2-original/deep-v2-modules.csv
+          test -f evidence/v21/classification.json
+          cp evidence/cna-v21/package-lock.json apps/kontu-next/package-lock.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add evidence/v2-original/deep-v2.json evidence/v2-original/deep-v2-modules.csv evidence/v21/classification.json evidence/v21/flight-crosswalk.csv evidence/v21/semantic-edges.csv evidence/cna-v21/create-next-app-version.txt evidence/cna-v21/resolved.txt apps/kontu-next/package-lock.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Record verified KONTU V2.1 audit evidence and npm lock"
+          git push origin HEAD:refs/heads/recovery/production-audit
