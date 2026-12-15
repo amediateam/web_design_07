@@ -1,4 +1,4 @@
-name: KONTU V3.4 accepted default rollback verification
+name: KONTU V3.5 deterministic motion laboratory
 on:
   push:
     branches: [recovery/production-audit]
@@ -15,63 +15,44 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: git diff --exit-code 3f12d86d3a5f3dde49524848750bb48da769c8f8 HEAD -- src tests package.json tsconfig.json vite.config.ts index.html evidence
-      - name: Verify all pre-existing accepted app files
-        run: |
-          set -euo pipefail
-          git ls-tree -r --name-only b5943d3c72706801c57d6ac22e41d56f15a06db7 apps/kontu-next | while IFS= read -r file; do
-            git diff --exit-code b5943d3c72706801c57d6ac22e41d56f15a06db7 HEAD -- "$file"
-          done
+      - run: git diff --exit-code a7910b8442b71cdddb8888f1955e040ef898c434 HEAD -- src tests package.json tsconfig.json vite.config.ts index.html apps/kontu-next evidence
       - run: npm install --no-audit --no-fund
       - run: npm run typecheck && npm test && npm run build
-  browser:
+  lab:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --check scripts/browser-v34-rollback.mjs && node --check scripts/accept-v34-rollback.mjs
-      - run: npm install --no-save --package-lock=false --no-audit --no-fund playwright@1.56.1 pngjs@7.0.0 pixelmatch@7.1.0
+      - run: node --check lab/motion/engine.mjs && node --check scripts/build-motion-fixtures-v35.mjs && node --check scripts/test-motion-v35.mjs && node --check scripts/runtime-consumer-v35.mjs
+      - run: node scripts/build-motion-fixtures-v35.mjs
+      - run: npm install --no-save --package-lock=false --no-audit --no-fund playwright@1.56.1
       - run: npx playwright install --with-deps chromium
-      - name: Build frozen control and restored default
-        run: |
-          git worktree add --detach "$RUNNER_TEMP/kontu-control" b5943d3c72706801c57d6ac22e41d56f15a06db7
-          (cd "$RUNNER_TEMP/kontu-control/apps/kontu-next" && npm ci --no-audit --no-fund && npm run build)
-          (cd apps/kontu-next && npm ci --no-audit --no-fund && npm run lint && npm run build && npm run typecheck)
-      - name: Verify restored default against frozen control
-        run: |
-          set -euo pipefail
-          (cd "$RUNNER_TEMP/kontu-control/apps/kontu-next" && exec npm run start -- --hostname 127.0.0.1 --port 3101) > "$RUNNER_TEMP/control.log" 2>&1 &
-          p1=$!
-          (cd apps/kontu-next && exec npm run start -- --hostname 127.0.0.1 --port 3100) > "$RUNNER_TEMP/candidate.log" 2>&1 &
-          p2=$!
-          trap 'kill "$p1" "$p2" 2>/dev/null || true' EXIT
-          for i in $(seq 1 30); do
-            if curl -fsS http://127.0.0.1:3100/ >/dev/null && curl -fsS http://127.0.0.1:3101/ >/dev/null; then break; fi
-            sleep 1
-          done
-          node scripts/smoke-next.mjs
-          node scripts/browser-v34-rollback.mjs
-          node scripts/accept-v34-rollback.mjs
+      - run: node scripts/test-motion-v35.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v34-rollback
-          path: evidence/v34/rollback/
-          if-no-files-found: warn
+          name: v35-lab
+          path: evidence/v35/
+  runtime:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: mkdir -p evidence/v35 && node scripts/runtime-consumer-v35.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v34-rollback-screenshots
-          path: artifacts/v34-rollback/
-          if-no-files-found: warn
+          name: v35-runtime
+          path: evidence/v35/runtime-consumers.json
   preserve:
-    needs: [baseline,browser]
-    if: always() && needs.baseline.result == 'success' && github.ref == 'refs/heads/recovery/production-audit'
+    needs: [baseline,lab,runtime]
+    if: github.ref == 'refs/heads/recovery/production-audit'
     runs-on: ubuntu-24.04
     permissions:
       contents: write
@@ -81,14 +62,18 @@ jobs:
           ref: recovery/production-audit
       - uses: actions/download-artifact@v4
         with:
-          name: v34-rollback
-          path: evidence/v34/rollback
+          name: v35-lab
+          path: evidence/v35
+      - uses: actions/download-artifact@v4
+        with:
+          name: v35-runtime
+          path: evidence/v35
       - run: |
           set -euo pipefail
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add evidence/v34/rollback
+          git add evidence/v35
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Preserve V3.4 rollback verification"
+          git commit -m "Preserve measured KONTU V3.5 laboratory evidence"
           git push origin HEAD:refs/heads/recovery/production-audit
