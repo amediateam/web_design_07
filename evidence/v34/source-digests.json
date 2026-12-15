@@ -1,0 +1,18 @@
+[
+  {
+    "path": "evidence/v2-original/deep-v2.json",
+    "sha256": "ce10f18ba026d40d65202fabd7ba368df3915a4d65ed6a6f4d47401579a7139a"
+  },
+  {
+    "path": "evidence/v31/runtime-semantic.json",
+    "sha256": "9b4fcd97317181570241b809bd37369ac3eb361bf52495faec2dc0301df854c4"
+  },
+  {
+    "path": "evidence/v32/runtime-semantic.json",
+    "sha256": "04fa71995d18c3d6cef3e4be7000b7fcb204562cf7e47f0676912ebed128a6a4"
+  },
+  {
+    "path": "evidence/v33/runtime-semantic.json",
+    "sha256": "26f290b91c11d9389ceba1230eac155a79e95ab31c7ca2547360371ce7b719a8"
+  }
+]

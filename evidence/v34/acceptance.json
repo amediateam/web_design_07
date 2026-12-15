@@ -1,0 +1,231 @@
+{
+  "status": "HOLD",
+  "pairs": [
+    {
+      "viewport": "desktop",
+      "scheme": "light",
+      "before": 0.07292052469135803,
+      "after": 0.07103009259259259,
+      "delta": -0.0018904320987654377,
+      "geometryBefore": 124.38194444444444,
+      "geometryAfter": 117.38194444444444,
+      "pageHeightBefore": 869,
+      "pageHeightAfter": 885
+    },
+    {
+      "viewport": "desktop",
+      "scheme": "dark",
+      "before": 0.06112268518518518,
+      "after": 0.05957638888888889,
+      "delta": -0.0015462962962962956,
+      "geometryBefore": 124.38194444444444,
+      "geometryAfter": 117.38194444444444,
+      "pageHeightBefore": 869,
+      "pageHeightAfter": 885
+    },
+    {
+      "viewport": "tablet",
+      "scheme": "light",
+      "before": 0.10856882731119792,
+      "after": 0.10840479532877605,
+      "delta": -0.000164031982421875,
+      "geometryBefore": 113.10763888888889,
+      "geometryAfter": 104.66319444444444,
+      "pageHeightBefore": 732,
+      "pageHeightAfter": 746
+    },
+    {
+      "viewport": "tablet",
+      "scheme": "dark",
+      "before": 0.09552256266276042,
+      "after": 0.09435145060221355,
+      "delta": -0.001171112060546875,
+      "geometryBefore": 113.10763888888889,
+      "geometryAfter": 104.66319444444444,
+      "pageHeightBefore": 732,
+      "pageHeightAfter": 746
+    },
+    {
+      "viewport": "mobile",
+      "scheme": "light",
+      "before": 0.15397982743954308,
+      "after": 0.15463300522542228,
+      "delta": 0.0006531777858791998,
+      "geometryBefore": 119.88888888888889,
+      "geometryAfter": 116.11111111111111,
+      "pageHeightBefore": 757,
+      "pageHeightAfter": 783
+    },
+    {
+      "viewport": "mobile",
+      "scheme": "dark",
+      "before": 0.13655972779195527,
+      "after": 0.13318750759509054,
+      "delta": -0.003372220196864728,
+      "geometryBefore": 119.88888888888889,
+      "geometryAfter": 116.11111111111111,
+      "pageHeightBefore": 757,
+      "pageHeightAfter": 783
+    }
+  ],
+  "regressions": [
+    {
+      "viewport": "mobile",
+      "scheme": "light",
+      "before": 0.15397982743954308,
+      "after": 0.15463300522542228,
+      "delta": 0.0006531777858791998,
+      "geometryBefore": 119.88888888888889,
+      "geometryAfter": 116.11111111111111,
+      "pageHeightBefore": 757,
+      "pageHeightAfter": 783
+    }
+  ],
+  "geometryRegressions": [
+    {
+      "viewport": "desktop",
+      "scheme": "light",
+      "before": 0.07292052469135803,
+      "after": 0.07103009259259259,
+      "delta": -0.0018904320987654377,
+      "geometryBefore": 124.38194444444444,
+      "geometryAfter": 117.38194444444444,
+      "pageHeightBefore": 869,
+      "pageHeightAfter": 885
+    },
+    {
+      "viewport": "desktop",
+      "scheme": "dark",
+      "before": 0.06112268518518518,
+      "after": 0.05957638888888889,
+      "delta": -0.0015462962962962956,
+      "geometryBefore": 124.38194444444444,
+      "geometryAfter": 117.38194444444444,
+      "pageHeightBefore": 869,
+      "pageHeightAfter": 885
+    },
+    {
+      "viewport": "tablet",
+      "scheme": "light",
+      "before": 0.10856882731119792,
+      "after": 0.10840479532877605,
+      "delta": -0.000164031982421875,
+      "geometryBefore": 113.10763888888889,
+      "geometryAfter": 104.66319444444444,
+      "pageHeightBefore": 732,
+      "pageHeightAfter": 746
+    },
+    {
+      "viewport": "tablet",
+      "scheme": "dark",
+      "before": 0.09552256266276042,
+      "after": 0.09435145060221355,
+      "delta": -0.001171112060546875,
+      "geometryBefore": 113.10763888888889,
+      "geometryAfter": 104.66319444444444,
+      "pageHeightBefore": 732,
+      "pageHeightAfter": 746
+    },
+    {
+      "viewport": "mobile",
+      "scheme": "light",
+      "before": 0.15397982743954308,
+      "after": 0.15463300522542228,
+      "delta": 0.0006531777858791998,
+      "geometryBefore": 119.88888888888889,
+      "geometryAfter": 116.11111111111111,
+      "pageHeightBefore": 757,
+      "pageHeightAfter": 783
+    },
+    {
+      "viewport": "mobile",
+      "scheme": "dark",
+      "before": 0.13655972779195527,
+      "after": 0.13318750759509054,
+      "delta": -0.003372220196864728,
+      "geometryBefore": 119.88888888888889,
+      "geometryAfter": 116.11111111111111,
+      "pageHeightBefore": 757,
+      "pageHeightAfter": 783
+    }
+  ],
+  "checks": [
+    {
+      "view": "desktop",
+      "name": "faq-toggle",
+      "status": "PASS"
+    },
+    {
+      "view": "desktop",
+      "name": "billing-radio-label",
+      "status": "PASS"
+    },
+    {
+      "view": "desktop",
+      "name": "budget-slider",
+      "status": "PASS"
+    },
+    {
+      "view": "desktop",
+      "name": "mockup-structure",
+      "status": "PASS"
+    },
+    {
+      "view": "desktop",
+      "name": "member-filter",
+      "status": "PASS"
+    },
+    {
+      "view": "desktop",
+      "name": "insights-mode",
+      "status": "PASS"
+    },
+    {
+      "view": "desktop",
+      "name": "dynamic-reduced-motion",
+      "status": "PASS"
+    },
+    {
+      "view": "mobile",
+      "name": "faq-toggle",
+      "status": "PASS"
+    },
+    {
+      "view": "mobile",
+      "name": "billing-radio-label",
+      "status": "PASS"
+    },
+    {
+      "view": "mobile",
+      "name": "budget-slider",
+      "status": "PASS"
+    },
+    {
+      "view": "mobile",
+      "name": "mockup-structure",
+      "status": "PASS"
+    },
+    {
+      "view": "mobile",
+      "name": "member-filter",
+      "status": "PASS"
+    },
+    {
+      "view": "mobile",
+      "name": "insights-mode",
+      "status": "PASS"
+    },
+    {
+      "view": "mobile",
+      "name": "dynamic-reduced-motion",
+      "status": "PASS"
+    },
+    {
+      "view": "mobile",
+      "name": "mobile-menu",
+      "status": "PASS"
+    }
+  ],
+  "failures": [],
+  "limitations": "Comparison of measured viewport and section geometry; full source, typography, animation and visual parity remain HOLD. No automatic promotion."
+}
