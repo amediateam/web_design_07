@@ -1,0 +1,53 @@
+name: KONTU V3.8 isolated endpoint integration
+on:
+  push:
+    branches: [recovery/v38-integration-lab]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  baseline:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: git diff --exit-code a4b2f3aab78279733fa305fec65c7c787ec3d3ca HEAD -- src tests package.json tsconfig.json vite.config.ts index.html apps/kontu-next evidence
+      - run: npm install --no-audit --no-fund
+      - run: npm run typecheck && npm test && npm run build
+  integration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: v37-original
+          run-id: 49491606114
+          github-token: ${{ github.token }}
+          path: evidence/v37
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: v37-differential
+          run-id: 49491606114
+          github-token: ${{ github.token }}
+          path: evidence/v37
+      - run: node --check scripts/intake-v38.mjs && node --check scripts/test-integration-v38.mjs && node --check lab/motion/integration-v38.mjs
+      - run: node scripts/intake-v38.mjs
+      - run: npm install --no-save --package-lock=false --no-audit --no-fund playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/test-integration-v38.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v38-integration
+          path: evidence/v38/

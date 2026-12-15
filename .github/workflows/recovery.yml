@@ -1,10 +1,11 @@
-name: KONTU V3.7 endpoint and event recovery
+name: KONTU V3.8 final dwell integration
 on:
   push:
     branches: [recovery/production-audit]
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   baseline:
     runs-on: ubuntu-24.04
@@ -15,42 +16,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: git diff --exit-code 3780c0b254a68b77e20682e9907448757ab6d2bf HEAD -- src tests package.json tsconfig.json vite.config.ts index.html apps/kontu-next evidence
+      - run: git diff --exit-code 15458cf7be8e8ba290076900d214a4c48c79c489 HEAD -- src tests package.json tsconfig.json vite.config.ts index.html apps/kontu-next evidence
       - run: npm install --no-audit --no-fund
       - run: npm run typecheck && npm test && npm run build
-  historical:
-    runs-on: ubuntu-24.04
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: node --check scripts/observe-original-v37.mjs && node --check lab/motion/endpoint-v37.mjs && node --check scripts/build-endpoints-v37.mjs && node --check scripts/test-endpoints-v37.mjs
-      - run: node scripts/build-endpoints-v37.mjs
-      - run: mv evidence/v37/endpoint-register.json evidence/v37/historical-endpoints.json
-      - uses: actions/upload-artifact@v4
-        with:
-          name: v37-historical
-          path: evidence/v37/historical-endpoints.json
-  original:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm install --no-save --package-lock=false --no-audit --no-fund playwright@1.56.1
-      - run: npx playwright install --with-deps chromium
-      - run: node scripts/observe-original-v37.mjs
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: v37-original
-          path: evidence/v37/original-dwell.json
-  differential:
-    needs: [historical,original]
-    if: always() && needs.historical.result == 'success'
+  integration:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -59,24 +28,24 @@ jobs:
         with:
           node-version: '22'
       - uses: actions/download-artifact@v4
-        continue-on-error: true
         with:
-          name: v37-original
-          path: evidence/v37
-      - run: node scripts/build-endpoints-v37.mjs
+          name: v38-integration
+          run-id: 49492064213
+          github-token: ${{ github.token }}
+          path: evidence/v38/initial
+      - run: node --check scripts/intake-v38.mjs && node --check scripts/test-integration-v38.mjs && node --check lab/motion/integration-v38.mjs
+      - run: node scripts/intake-v38.mjs
       - run: npm install --no-save --package-lock=false --no-audit --no-fund playwright@1.56.1
       - run: npx playwright install --with-deps chromium
-      - run: node scripts/test-endpoints-v37.mjs
+      - run: node scripts/test-integration-v38.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v37-differential
-          path: |
-            evidence/v37/endpoint-register.json
-            evidence/v37/acceptance.json
+          name: v38-final
+          path: evidence/v38/
   preserve:
-    needs: [baseline,historical,original,differential]
-    if: always() && needs.baseline.result == 'success' && needs.historical.result == 'success' && github.ref == 'refs/heads/recovery/production-audit'
+    needs: [baseline,integration]
+    if: always() && needs.baseline.result == 'success' && github.ref == 'refs/heads/recovery/production-audit'
     runs-on: ubuntu-24.04
     permissions:
       contents: write
@@ -86,24 +55,14 @@ jobs:
           ref: recovery/production-audit
       - uses: actions/download-artifact@v4
         with:
-          name: v37-historical
-          path: evidence/v37
-      - uses: actions/download-artifact@v4
-        continue-on-error: true
-        with:
-          name: v37-original
-          path: evidence/v37
-      - uses: actions/download-artifact@v4
-        continue-on-error: true
-        with:
-          name: v37-differential
-          path: evidence/v37
+          name: v38-final
+          path: evidence/v38
       - run: |
           set -euo pipefail
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add evidence/v37
+          git add evidence/v38
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Preserve V3.7 endpoint and event evidence"
+          git commit -m "Preserve final V3.8 integration evidence"
           git push origin HEAD:refs/heads/recovery/production-audit
